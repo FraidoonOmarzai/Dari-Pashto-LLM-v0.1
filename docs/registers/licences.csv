@@ -1,0 +1,12 @@
+source,url,licence,date_downloaded,languages,use,redistribute,commercial,notes
+Afghan Instruct (project),,CC BY 4.0,,Afghan Dari; Afghan Pashto,train,yes,yes,origin recorded per item
+AfghanEval own items (project),,CC BY 4.0,,Afghan Dari; Afghan Pashto,eval,yes (dev only),yes,test split kept private
+FLORES+,https://huggingface.co/datasets/openlanguagedata/flores_plus,CC BY-SA 4.0,,prs_Arab; pbt_Arab,eval,share-alike,yes,load by script; do not re-upload
+Belebele,https://huggingface.co/datasets/facebook/belebele,CC BY-SA 4.0,,pbt_Arab (no Dari),eval,share-alike,yes,load by script
+Aya Dataset,https://huggingface.co/datasets/CohereForAI/aya_dataset,Apache 2.0,,pus; pes (Iranian),train,yes,yes,use Pashto
+OpenAssistant OASST1,https://huggingface.co/datasets/OpenAssistant/oasst1,Apache 2.0,,mostly English,train; translation source,yes,yes,
+OPUS corpora,https://opus.nlpl.eu,per corpus,,Pashto; Persian,train,check each,check each,exclude NC corpora
+CC-100,https://data.statmt.org/cc-100/,Common Crawl terms,,Pashto,train,check,check,filter with GlotLID
+GlotLID,https://github.com/cisnlp/GlotLID,check repository,,1665 languages,tool,-,-,
+COMET (unbabel-comet 2.2.7 + model),https://github.com/Unbabel/COMET,check package and model card,,multilingual,eval metric,-,-,run in isolated uvx environment; record exact model and licence
+Base model (ADR-001),,,,multilingual,base; drafting,,,record exact version

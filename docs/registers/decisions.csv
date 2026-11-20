@@ -1,0 +1,14 @@
+id,date,decision,reason,decided_by
+DEC-013,2026-11-20,RunPod hard spending limit set; AAII organisation created on Hugging Face,Charter spending controls and publishing under AAII (Phase 0 setup),Project lead
+DEC-012,2026-11-20,"Raters: Fraidoon Omarzai (Dari and Pashto, lead), Said Arif (Pashto), Jalaluddin (Dari), Naheed (Dari and Pashto); GPU provider RunPod; Hugging Face account created",Gives each language at least two native-speaker raters for 20% sample checks and blind ratings; RunPod is the provider priced in the charter budget,Project lead
+DEC-011,2026-11-20,Gate 0 passed: PRD (01-prd v1.2) and project charter (02-project-charter v1.2) approved; start Phase 1,Written approval received from AAII (sponsor),AAII (sponsor)
+DEC-010,2026-11-18,Remove fasttext-numpy2 from core dependencies until Phase 3,No Windows wheel (needs MSVC to build) and GlotLID is not used before Phase 3; re-add (Linux-only marker or C++ Build Tools) when building the data mix,Project lead
+DEC-009,2026-11-18,Use uv with Python 3.12; pin every direct dependency exactly; commit uv.lock,Same environment today and in future on every machine,Project lead
+DEC-008,2026-11-17,Keep all documents as Markdown in the Git repo with PR review,Versioned and reviewable like code; the way AI labs work,Project lead
+DEC-007,2026-11-17,Draft training data only with Apache 2.0 models; record origin per item,Other providers' terms forbid training on outputs,Project lead
+DEC-006,2026-11-17,Build two datasets: AfghanEval and Afghan Instruct,Fixes Iranian drift; open assets for Afghan users,Project lead
+DEC-005,2026-11-17,Project lead is lead native-speaker writer and rater; helpers as second raters,Native speaker; saves cost and time,Project lead
+DEC-004,2026-11-17,Start now; publish by 22 Dec; close by 25 Dec 2026,Release before end of 2026,Project lead
+DEC-003,2026-11-15,Run in 8 phases one at a time,Clear finish line per phase,Project lead
+DEC-002,2026-11-15,Start with the open model project before the tutor,Tests the technical risk first,Project lead
+DEC-001,2026-11-13,Build an open Afghan Dari/Pashto model under AAII,Real gap for Afghan users; fits AAII mission,Project lead

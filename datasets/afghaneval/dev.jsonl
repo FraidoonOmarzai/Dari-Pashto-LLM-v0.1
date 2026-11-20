@@ -1,0 +1,1 @@
+{"id": "AE-PRS-QA-0001", "lang": "prs_AF", "task": "qa", "input": "پایتخت افغانستان کدام شهر است؟", "reference": "پایتخت افغانستان شهر کابل است.", "source": "project", "author": "FO", "checker": "", "split": "dev", "notes": "example: replace"}

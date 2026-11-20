@@ -1,0 +1,15 @@
+id,risk,likelihood,impact,response,owner,status,last_reviewed
+R1,Schedule slips past 22 Dec,High,High,25-35 h/week; cut order; checkpoint 10 Dec; evaluation and safety never cut,Lead,Open,2026-11-17
+R2,Afghan Instruct writing takes longer than planned,High,Medium,1 hour a day from 21 Nov; draft with Apache 2.0 model then correct; helpers; minimum 1000,Lead,Open,2026-11-17
+R3,Dari output still drifts into Iranian Persian,Medium,High,Weight Afghan Instruct up; dialect rating and marker score,Lead,Open,2026-11-17
+R4,Bias: one person writes and rates most items,Medium,Medium,Blind rating; second rater on 20% sample; report agreement,Lead,Open,2026-11-17
+R5,Training data from models whose terms forbid it,Medium,High,Apache 2.0 drafting only; origin recorded per item,Lead,Open,2026-11-17
+R6,Fine-tuning weakens safety behaviour,Medium,High,Safety examples in training; red-team base vs v0.1; launch bar L5,Lead,Open,2026-11-17
+R7,Fine-tuning gives little or no gain,Medium,Medium,Baseline first; 3 runs; publish honest result,Lead,Open,2026-11-17
+R8,A training-data licence blocks publication,Medium,High,Licence register; exclude NC and unclear sources,Lead,Open,2026-11-17
+R9,Benchmark contamination,Medium,Medium,Hidden test split; n-gram overlap check,Lead,Open,2026-11-17
+R10,Model forgets English,Medium,Medium,English mix; English check,Lead,Open,2026-11-17
+R11,Not enough user testers by 21 Dec,Medium,Medium,Recruit via AAII Telegram/YouTube from 10 Dec; family and team mates,Lead,Open,2026-11-17
+R12,GPU cost overrun or memory failures,Low,Low,4-bit QLoRA; spending cap; test small first,Lead,Watching,2026-11-17
+R13,Scope creep,High,Medium,later.md; change requests,Lead and sponsor,Open,2026-11-17
+R14,Harmful output from public demo,Medium,High,Disclaimer; system prompt; takedown within 24 h,Lead,Open,2026-11-17
