@@ -21,6 +21,8 @@ All project documents live here, in Markdown, next to the code. This is how AI l
 | — | [Change requests](changes/) | Changes to scope, budget, dates | As needed | Template |
 | — | [Guides](guides/) | Writing, rating and red-teaming instructions | Living | Active |
 
+**Related plans:** [phase guides](../developments/PHASES/) (step-by-step work per phase) · [AfghanEval v1.0 plan](../developments/RESEARCH/AFGHANEVAL_V1_PLAN.md) (research benchmark, from Jan 2027).
+
 ## Three kinds of document, three update rules
 
 1. **Frozen documents** (PRD, charter, design doc, evaluation plan). Written, reviewed and approved once. After approval you do **not** rewrite them. If something changes, you write an ADR (technical) or a change request (scope, budget, dates), link it from the document's change log, and bump the version (1.0 → 1.1). This keeps an honest record of what was planned versus what happened.
