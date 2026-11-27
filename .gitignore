@@ -14,3 +14,8 @@ eval/redteam/
 
 TASK_LATER_research-programme.md
 AAII-Project-Summary.pdf 
+
+eval/outputs/
+eval/ratings/
+datasets/afghaneval/private/
+mlflow.db

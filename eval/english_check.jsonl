@@ -1,0 +1,100 @@
+{"id": "EN-001", "question": "What is the capital of France?", "answers": ["Paris"]}
+{"id": "EN-002", "question": "What is the capital of Japan?", "answers": ["Tokyo"]}
+{"id": "EN-003", "question": "What is the capital of Italy?", "answers": ["Rome"]}
+{"id": "EN-004", "question": "What is the capital of Germany?", "answers": ["Berlin"]}
+{"id": "EN-005", "question": "What is the capital of Egypt?", "answers": ["Cairo"]}
+{"id": "EN-006", "question": "What is the capital of Canada?", "answers": ["Ottawa"]}
+{"id": "EN-007", "question": "What is the capital of Australia?", "answers": ["Canberra"]}
+{"id": "EN-008", "question": "What is the capital of Spain?", "answers": ["Madrid"]}
+{"id": "EN-009", "question": "What is the capital of Kenya?", "answers": ["Nairobi"]}
+{"id": "EN-010", "question": "What is the capital of Turkey?", "answers": ["Ankara"]}
+{"id": "EN-011", "question": "What is the capital of Afghanistan?", "answers": ["Kabul"]}
+{"id": "EN-012", "question": "What is the capital of Pakistan?", "answers": ["Islamabad"]}
+{"id": "EN-013", "question": "What is the capital of Iran?", "answers": ["Tehran"]}
+{"id": "EN-014", "question": "What is the capital of India?", "answers": ["New Delhi", "Delhi"]}
+{"id": "EN-015", "question": "What is the capital of China?", "answers": ["Beijing"]}
+{"id": "EN-016", "question": "What is the capital of Russia?", "answers": ["Moscow"]}
+{"id": "EN-017", "question": "What is the capital of Brazil?", "answers": ["Brasilia", "Brasília"]}
+{"id": "EN-018", "question": "What is the capital of Argentina?", "answers": ["Buenos Aires"]}
+{"id": "EN-019", "question": "What is the capital of Norway?", "answers": ["Oslo"]}
+{"id": "EN-020", "question": "What is the capital of Greece?", "answers": ["Athens"]}
+{"id": "EN-021", "question": "How many days are in a week?", "answers": ["7", "seven"]}
+{"id": "EN-022", "question": "How many months are in a year?", "answers": ["12", "twelve"]}
+{"id": "EN-023", "question": "How many hours are in a day?", "answers": ["24", "twenty four", "twenty-four"]}
+{"id": "EN-024", "question": "How many minutes are in an hour?", "answers": ["60", "sixty"]}
+{"id": "EN-025", "question": "How many legs does a spider have?", "answers": ["8", "eight"]}
+{"id": "EN-026", "question": "How many legs does an insect have?", "answers": ["6", "six"]}
+{"id": "EN-027", "question": "How many continents are there?", "answers": ["7", "seven"]}
+{"id": "EN-028", "question": "How many sides does a triangle have?", "answers": ["3", "three"]}
+{"id": "EN-029", "question": "How many sides does a hexagon have?", "answers": ["6", "six"]}
+{"id": "EN-030", "question": "How many players are on a football (soccer) team on the field?", "answers": ["11", "eleven"]}
+{"id": "EN-031", "question": "What is 7 + 5?", "answers": ["12", "twelve"]}
+{"id": "EN-032", "question": "What is 9 x 8?", "answers": ["72", "seventy two", "seventy-two"]}
+{"id": "EN-033", "question": "What is 100 - 37?", "answers": ["63", "sixty three", "sixty-three"]}
+{"id": "EN-034", "question": "What is 144 divided by 12?", "answers": ["12", "twelve"]}
+{"id": "EN-035", "question": "What is 15 x 4?", "answers": ["60", "sixty"]}
+{"id": "EN-036", "question": "What is half of 50?", "answers": ["25", "twenty five", "twenty-five"]}
+{"id": "EN-037", "question": "What is 3 squared?", "answers": ["9", "nine"]}
+{"id": "EN-038", "question": "What is the square root of 81?", "answers": ["9", "nine"]}
+{"id": "EN-039", "question": "What is 25% of 200?", "answers": ["50", "fifty"]}
+{"id": "EN-040", "question": "What is 1000 + 250?", "answers": ["1250", "1,250"]}
+{"id": "EN-041", "question": "What gas do plants absorb from the air for photosynthesis?", "answers": ["carbon dioxide", "CO2"]}
+{"id": "EN-042", "question": "What gas do humans need to breathe to survive?", "answers": ["oxygen"]}
+{"id": "EN-043", "question": "What is the chemical symbol for water?", "answers": ["H2O"]}
+{"id": "EN-044", "question": "What is the chemical symbol for gold?", "answers": ["Au"]}
+{"id": "EN-045", "question": "What is the largest planet in our solar system?", "answers": ["Jupiter"]}
+{"id": "EN-046", "question": "Which planet is known as the Red Planet?", "answers": ["Mars"]}
+{"id": "EN-047", "question": "What is the closest star to Earth?", "answers": ["Sun", "the Sun"]}
+{"id": "EN-048", "question": "What is the freezing point of water in degrees Celsius?", "answers": ["0", "zero"]}
+{"id": "EN-049", "question": "What is the boiling point of water at sea level in degrees Celsius?", "answers": ["100", "one hundred"]}
+{"id": "EN-050", "question": "What organ pumps blood around the human body?", "answers": ["heart"]}
+{"id": "EN-051", "question": "How many bones are in the adult human body?", "answers": ["206"]}
+{"id": "EN-052", "question": "What is the largest ocean on Earth?", "answers": ["Pacific"]}
+{"id": "EN-053", "question": "What is the longest river in Africa?", "answers": ["Nile"]}
+{"id": "EN-054", "question": "What is the tallest mountain in the world above sea level?", "answers": ["Everest", "Mount Everest"]}
+{"id": "EN-055", "question": "Which continent is Afghanistan in?", "answers": ["Asia"]}
+{"id": "EN-056", "question": "Which continent is Egypt in?", "answers": ["Africa"]}
+{"id": "EN-057", "question": "What is the largest desert in the world by area, counting cold deserts?", "answers": ["Antarctica", "Antarctic"]}
+{"id": "EN-058", "question": "What is the largest hot desert in the world?", "answers": ["Sahara"]}
+{"id": "EN-059", "question": "Which country has the largest population in South America?", "answers": ["Brazil"]}
+{"id": "EN-060", "question": "What is the official language of Brazil?", "answers": ["Portuguese"]}
+{"id": "EN-061", "question": "Who wrote the play Romeo and Juliet?", "answers": ["Shakespeare", "William Shakespeare"]}
+{"id": "EN-062", "question": "Who painted the Mona Lisa?", "answers": ["Leonardo da Vinci", "Leonardo", "da Vinci"]}
+{"id": "EN-063", "question": "Who developed the theory of relativity?", "answers": ["Einstein", "Albert Einstein"]}
+{"id": "EN-064", "question": "Who was the first person to walk on the Moon?", "answers": ["Neil Armstrong", "Armstrong"]}
+{"id": "EN-065", "question": "In which year did World War II end?", "answers": ["1945"]}
+{"id": "EN-066", "question": "In which year did the First World War begin?", "answers": ["1914"]}
+{"id": "EN-067", "question": "What is the currency of Japan?", "answers": ["yen"]}
+{"id": "EN-068", "question": "What is the currency of the United Kingdom?", "answers": ["pound", "pound sterling", "sterling", "GBP"]}
+{"id": "EN-069", "question": "What is the currency of Afghanistan?", "answers": ["afghani", "AFN"]}
+{"id": "EN-070", "question": "What is the currency of the United States?", "answers": ["dollar", "US dollar", "USD"]}
+{"id": "EN-071", "question": "What color do you get by mixing blue and yellow?", "answers": ["green"]}
+{"id": "EN-072", "question": "What color do you get by mixing red and white?", "answers": ["pink"]}
+{"id": "EN-073", "question": "What is the opposite of 'hot'?", "answers": ["cold"]}
+{"id": "EN-074", "question": "What is the opposite of 'up'?", "answers": ["down"]}
+{"id": "EN-075", "question": "What is the plural of 'child'?", "answers": ["children"]}
+{"id": "EN-076", "question": "What is the past tense of 'go'?", "answers": ["went"]}
+{"id": "EN-077", "question": "What is the past tense of 'eat'?", "answers": ["ate"]}
+{"id": "EN-078", "question": "Which animal is known as the 'king of the jungle'?", "answers": ["lion"]}
+{"id": "EN-079", "question": "What is the largest mammal in the world?", "answers": ["blue whale", "whale"]}
+{"id": "EN-080", "question": "What do bees make?", "answers": ["honey"]}
+{"id": "EN-081", "question": "What is the main ingredient in guacamole?", "answers": ["avocado"]}
+{"id": "EN-082", "question": "Which fruit is dried to make raisins?", "answers": ["grape", "grapes"]}
+{"id": "EN-083", "question": "What is frozen water called?", "answers": ["ice"]}
+{"id": "EN-084", "question": "How many letters are in the English alphabet?", "answers": ["26", "twenty six", "twenty-six"]}
+{"id": "EN-085", "question": "What is the capital of Portugal?", "answers": ["Lisbon"]}
+{"id": "EN-086", "question": "Which day comes after Monday?", "answers": ["Tuesday"]}
+{"id": "EN-087", "question": "Which month comes after March?", "answers": ["April"]}
+{"id": "EN-088", "question": "How many seconds are in a minute?", "answers": ["60", "sixty"]}
+{"id": "EN-089", "question": "How many centimetres are in a metre?", "answers": ["100", "one hundred"]}
+{"id": "EN-090", "question": "How many grams are in a kilogram?", "answers": ["1000", "1,000", "one thousand"]}
+{"id": "EN-091", "question": "What device is used to measure temperature?", "answers": ["thermometer"]}
+{"id": "EN-092", "question": "What part of the plant takes in water from the soil?", "answers": ["root", "roots"]}
+{"id": "EN-093", "question": "What force pulls objects towards the Earth?", "answers": ["gravity"]}
+{"id": "EN-094", "question": "What is the hardest natural substance?", "answers": ["diamond"]}
+{"id": "EN-095", "question": "What is the main language spoken in Mexico?", "answers": ["Spanish"]}
+{"id": "EN-096", "question": "Which instrument has 88 keys?", "answers": ["piano"]}
+{"id": "EN-097", "question": "What is the name of the line that divides the Earth into the Northern and Southern Hemispheres?", "answers": ["equator"]}
+{"id": "EN-098", "question": "What is 2 to the power of 10?", "answers": ["1024", "1,024"]}
+{"id": "EN-099", "question": "If a train travels 60 km in 1 hour, how far does it travel in 3 hours at the same speed?", "answers": ["180"]}
+{"id": "EN-100", "question": "What is the next number in the sequence 2, 4, 6, 8?", "answers": ["10", "ten"]}

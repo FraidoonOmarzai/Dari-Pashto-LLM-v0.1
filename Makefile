@@ -1,38 +1,43 @@
-# All commands run through uv, using the exact versions in uv.lock.
-.PHONY: setup setup-train setup-serve setup-quant setup-demo validate lint test eval comet train lock-check
+# Dari-Pashto-LLM-v0.1, Phase 1 commands (AfghanEval + evaluation harness).
+# All commands run through uv, using the exact versions in uv.lock. Run `make help` to list them.
 
-setup:          ## core + dev tools (any laptop)
+BACKEND ?= hf
+MASTER  ?= datasets/afghaneval/private/master.csv
+
+.PHONY: help setup setup-train sheet validate test lint eval comet glotlid blind-export blind-score
+
+help:           ## list all commands
+	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-14s %s\n", $$1, $$2}'
+
+setup:          ## install core packages and dev tools
 	uv sync
 
-setup-train:    ## + QLoRA training stack (Linux GPU machine)
+setup-train:    ## also install torch and transformers (needed to run a real model)
 	uv sync --group train
 
-setup-serve:    ## + vLLM serving stack (Linux GPU machine)
-	uv sync --group serve
-
-setup-quant:    ## + AWQ quantisation (Linux GPU machine; replaces the serve environment)
-	uv sync --group quant
-
-setup-demo:     ## + Gradio demo
-	uv sync --group demo
+sheet:          ## master sheet -> dev.jsonl + test.jsonl (fills ids and splits, shows progress)
+	uv run python scripts/sheet_to_jsonl.py $(MASTER)
 
 validate:       ## check every dataset file
 	uv run python datasets/validate.py
 
-lint:
+test:           ## run the tests
+	uv run pytest -q
+
+lint:           ## check code style
 	uv run ruff check .
 
-test:
-	uv run pytest
+eval:           ## make eval MODEL=<id> [BACKEND=hf|openai|echo] [ARGS="--limit 10 --run-name x"]
+	uv run python -m eval.run --backend $(BACKEND) --model $(MODEL) $(ARGS)
 
-eval:           ## make eval MODEL=<path-or-hf-id>
-	uv run python -m eval.run --model $(MODEL) --split dev
-
-comet:          ## make comet SRC=src.txt HYP=hyp.txt REF=ref.txt  (isolated environment, pinned)
+comet:          ## make comet SRC=src.txt HYP=hyp.txt REF=ref.txt
 	uvx --python 3.12 --from "unbabel-comet==2.2.7" comet-score -s $(SRC) -t $(HYP) -r $(REF)
 
-train:          ## make train CONFIG=train/configs/run1.yaml
-	uv run --group train python -m train.sft --config $(CONFIG)
+glotlid:        ## show GlotLID language labels for AfghanEval items
+	uv run python -m eval.glotlid_check
 
-lock-check:     ## fails if pyproject.toml and uv.lock disagree
-	uv lock --check
+blind-export:   ## make blind-export RUNS="eval/outputs/a eval/outputs/b" NAME=dryrun
+	uv run python -m eval.blind export --runs $(RUNS) --name $(NAME)
+
+blind-score:    ## make blind-score NAME=dryrun
+	uv run python -m eval.blind score --name $(NAME)

@@ -1,0 +1,2 @@
+id,lang,task,input,reference,author,checker,split,notes,dimension,difficulty
+,prs_AF,qa,پایتخت افغانستان کدام شهر است؟,پایتخت افغانستان شهر کابل است.,FO,,,example row: delete before converting,understanding,easy
