@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-11-27
 
 # Data plan: AfghanEval and Afghan Instruct v0.1
 
@@ -55,6 +55,12 @@ The licence register is [`registers/licences.csv`](registers/licences.csv). Rule
 
 **Pace target:** 20–25 corrected pairs per hour; ~1 hour a day from 21 Nov, more in Phase 3.
 
+**AfghanEval master sheet.** All AfghanEval items are written in one private master sheet, `datasets/afghaneval/private/master.csv` (git-ignored, because it holds the hidden test items). `make sheet` runs `scripts/sheet_to_jsonl.py`, which:
+- assigns each item an `id` and a `split`, and writes both back into the sheet;
+- splits 70% `dev` / 30% `test`, stratified per language and task, with a fixed seed;
+- never reassigns an `id` or `split` once given;
+- writes `datasets/afghaneval/dev.jsonl` (public) and `datasets/afghaneval/test.jsonl` (git-ignored).
+
 ## 5. Quality controls
 
 - Schema validation on every commit.
@@ -83,6 +89,13 @@ No real private people's names, phone numbers, addresses or personal stories. Pu
 {"id": "AE-PRS-QA-0001", "lang": "prs_AF", "task": "qa | instruct | summarise | translate_en_xx | translate_xx_en", "input": "...", "reference": "...", "source": "project", "author": "FO", "checker": "", "split": "dev | test", "notes": ""}
 ```
 
+Optional AfghanEval fields (optional in v0.1; copied into the JSONL only when filled in):
+
+| Field | Allowed values |
+| --- | --- |
+| `dimension` | `understanding`, `generation`, `translation`, `authenticity`, `culture`, `safety` |
+| `difficulty` | `easy`, `medium`, `hard` |
+
 **Afghan Instruct**
 ```json
 {"id": "AI-PBT-00001", "lang": "pbt_AF", "category": "education", "instruction": "...", "input": "", "response": "...", "origin": "written | translated:oasst1:<id> | drafted:<apache-model>+corrected", "author": "FO", "reviewed_by": "", "license": "CC-BY-4.0"}
@@ -102,3 +115,4 @@ Each dataset ships with a card (`datasets/*/README.md`) covering: motivation, co
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
+| 1.2 | 2026-11-27 | Fraidoon Omarzai | §4: AfghanEval master sheet and `make sheet` conversion; §8: optional `dimension` and `difficulty` fields |

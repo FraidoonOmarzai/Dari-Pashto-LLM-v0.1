@@ -1,4 +1,7 @@
 id,date,decision,reason,decided_by
+DEC-016,2026-11-27,"AfghanEval v1.0 plan adopted for the research programme starting 4 Jan 2027 (six dimensions, 400 scored items per language plus a 50-item safety module per language)",Plan stored in developments/RESEARCH/AFGHANEVAL_V1_PLAN.md; no change to the v0.1 project,Project lead
+DEC-015,2026-11-27,Optional dimension and difficulty columns added to the AfghanEval master sheet; the converter keeps extra columns,Forward compatibility with AfghanEval v1.0; no change to v0.1 scope,Project lead
+DEC-014,2026-11-27,"AfghanEval items are written in one private master sheet and converted with scripts/sheet_to_jsonl.py (stratified 70/30 split, fixed seed; ids and splits never reassigned)",One source of truth; split fixed before any model output is seen,Project lead
 DEC-013,2026-11-20,RunPod hard spending limit set; AAII organisation created on Hugging Face,Charter spending controls and publishing under AAII (Phase 0 setup),Project lead
 DEC-012,2026-11-20,"Raters: Fraidoon Omarzai (Dari and Pashto, lead), Said Arif (Pashto), Jalaluddin (Dari), Naheed (Dari and Pashto); GPU provider RunPod; Hugging Face account created",Gives each language at least two native-speaker raters for 20% sample checks and blind ratings; RunPod is the provider priced in the charter budget,Project lead
 DEC-011,2026-11-20,Gate 0 passed: PRD (01-prd v1.2) and project charter (02-project-charter v1.2) approved; start Phase 1,Written approval received from AAII (sponsor),AAII (sponsor)
