@@ -3,7 +3,7 @@
 Open Afghan Dari and Pashto language model, instruction dataset (Afghan Instruct) and benchmark (AfghanEval), published by AAII. Real users: Afghan speakers, NGOs, teachers, developers who need a free, self-hostable model that writes natural Afghan Dari and Pashto.
 
 ## Current phase
-**Phase 0 — Initiation (17–20 Nov 2026).** Update this line at the start of every phase.
+**Phase 1 — Benchmark: AfghanEval and evaluation harness (21–29 Nov 2026).** Update this line at the start of every phase.
 Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not start work from a later phase.
 
 ## Where things are
