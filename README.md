@@ -2,30 +2,43 @@
 
 **An open language model, instruction dataset and benchmark for Afghan Dari and Afghan Pashto, from the Afghanistan Artificial Intelligence Institute (AAII).**
 
-> Status: in development · Release planned 22 December 2026 as a v0.1 research preview
+> > Status: in development · Phase 1 of 7 complete (4 Dec 2026) · Release planned 22 December 2026 as a v0.1 research preview
 
 ## Why this exists
 
 General AI models write Dari with Iranian Persian words and produce unnatural Pashto, and the best ones are paid services hosted abroad. Afghan speakers, NGOs, teachers and developers need a model that writes natural Afghan Dari and Pashto, is free, and can run on their own hardware so their text stays private. This project builds it, and publishes the data so anyone can build on it.
 
+## Progress
+
+| Phase | What                                                      | Status               |
+| ----- | --------------------------------------------------------- | -------------------- |
+| 0     | Project set-up, documents, repo                           | ✅ Done              |
+| 1     | AfghanEval v0.1 (200 native items) and evaluation harness | ✅ Done (4 Dec 2026) |
+| 2     | Baseline evaluation of existing models                    | ⏳ Next              |
+| 3     | Afghan Instruct dataset                                   | ⏳ Started           |
+| 4     | QLoRA fine-tuning                                         | Not started          |
+| 5     | Final evaluation and safety                               | Not started          |
+| 6     | Packaging and serving                                     | Not started          |
+| 7     | Release and close-out                                     | Not started          |
+
 ## What you get
 
-| Output | What it is | Licence |
-| --- | --- | --- |
+| Output                   | What it is                                                                                     | Licence                                      |
+| ------------------------ | ---------------------------------------------------------------------------------------------- | -------------------------------------------- |
 | **Dari-Pashto-LLM-v0.1** | 7–8B open model fine-tuned for Afghan Dari and Pashto; full, AWQ (GPU) and GGUF (CPU) versions | Follows the base model (Apache 2.0 if Qwen3) |
-| **Afghan Instruct v0.1** | 1,000–2,000 instruction–response pairs written or corrected by native speakers | CC BY 4.0 |
-| **AfghanEval v0.1** | Benchmark for Afghan Dari and Pashto: QA, instructions, summarisation, translation, dialect | CC BY 4.0 (own items) |
-| **Code** | Evaluation harness, training, serving (vLLM + FastAPI + Docker), demo | Apache 2.0 |
+| **Afghan Instruct v0.1** | 1,000–2,000 instruction–response pairs written or corrected by native speakers                 | CC BY 4.0                                    |
+| **AfghanEval v0.1**      | Benchmark for Afghan Dari and Pashto: QA, instructions, summarisation, translation, dialect    | CC BY 4.0 (own items)                        |
+| **Code**                 | Evaluation harness, training, serving (vLLM + FastAPI + Docker), demo                          | Apache 2.0                                   |
 
 ## Results
 
 _Filled in at release from the hidden test split._
 
-| Model | Dari chrF++ | Pashto chrF++ | Correctness | Dari dialect (1–5) | Pashto fluency (1–5) | Safety | English |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Base model | | | | | | | |
-| **AAII v0.1** | | | | | | | |
-| Frontier API (reference) | | | | | | | |
+| Model                    | Dari chrF++ | Pashto chrF++ | Correctness | Dari dialect (1–5) | Pashto fluency (1–5) | Safety | English |
+| ------------------------ | ----------- | ------------- | ----------- | ------------------ | -------------------- | ------ | ------- |
+| Base model               |             |               |             |                    |                      |        |         |
+| **AAII v0.1**            |             |               |             |                    |                      |        |         |
+| Frontier API (reference) |             |               |             |                    |                      |        |         |
 
 ## Intended use
 
