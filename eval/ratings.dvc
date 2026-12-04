@@ -1,0 +1,6 @@
+outs:
+- md5: 93d540d1a538540bf32b9d6af8fde44b.dir
+  size: 8421
+  nfiles: 4
+  hash: md5
+  path: ratings

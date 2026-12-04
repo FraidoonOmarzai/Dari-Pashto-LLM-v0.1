@@ -1,6 +1,6 @@
 id,risk,likelihood,impact,response,owner,status,last_reviewed
 R1,Schedule slips past 22 Dec,High,High,25-35 h/week; cut order; checkpoint 10 Dec; evaluation and safety never cut,Lead,Open,2026-11-17
-R2,Afghan Instruct writing takes longer than planned,High,Medium,1 hour a day from 21 Nov; draft with Apache 2.0 model then correct; helpers; minimum 1000,Lead,Open,2026-11-17
+R2,Afghan Instruct below 1000 items by 10 Dec,High,High,Draft with Qwen (Apache 2.0) and correct by hand; ask NO and JO for help; accept 600–800 as the minimum,FO,Open,2026-12-04
 R3,Dari output still drifts into Iranian Persian,Medium,High,Weight Afghan Instruct up; dialect rating and marker score,Lead,Open,2026-11-17
 R4,Bias: one person writes and rates most items,Medium,Medium,Blind rating; second rater on 20% sample; report agreement,Lead,Open,2026-11-17
 R5,Training data from models whose terms forbid it,Medium,High,Apache 2.0 drafting only; origin recorded per item,Lead,Open,2026-11-17
@@ -13,3 +13,4 @@ R11,Not enough user testers by 21 Dec,Medium,Medium,Recruit via AAII Telegram/Yo
 R12,GPU cost overrun or memory failures,Low,Low,4-bit QLoRA; spending cap; test small first,Lead,Watching,2026-11-17
 R13,Scope creep,High,Medium,later.md; change requests,Lead and sponsor,Open,2026-11-17
 R14,Harmful output from public demo,Medium,High,Disclaimer; system prompt; takedown within 24 h,Lead,Open,2026-11-17
+R15,Phase 2 baseline about 4 days late,Medium,Medium,Run baselines on the GPU over the weekend of 5–6 Dec; overlap with Phase 3,FO,Open,2026-12-04

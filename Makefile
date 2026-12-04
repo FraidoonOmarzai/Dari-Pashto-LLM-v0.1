@@ -3,6 +3,7 @@
 
 BACKEND ?= hf
 MASTER  ?= datasets/afghaneval/private/master.csv
+export PYTHONUTF8 := 1
 
 .PHONY: help setup setup-train sheet validate test lint eval comet glotlid blind-export blind-score
 

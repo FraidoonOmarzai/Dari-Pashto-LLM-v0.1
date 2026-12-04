@@ -87,7 +87,7 @@ def _nan_to_none(x):
 
 
 def score(records: list[dict]) -> dict:
-    markers = metrics.load_markers(lang="prs")
+    markers = {"prs_AF": metrics.load_markers(lang="prs"), "pbt_AF": metrics.load_markers(lang="pbt")}
     out: dict = {}
     groups = defaultdict(list)
     for r in records:
@@ -100,9 +100,9 @@ def score(records: list[dict]) -> dict:
         if suite in ("afghaneval", "flores"):
             refs = [r["reference"] for r in rows]
             entry["chrf_pp"] = metrics.chrf_pp(hyps, refs)
-            writes_dari = lang == "prs_AF" and task != "translate_xx_en"
-            if writes_dari:
-                entry["dialect_marker_rate"] = metrics.marker_rate(hyps, markers)
+            writes_target = lang in markers and task != "translate_xx_en"
+            if writes_target and markers[lang]:
+                entry["dialect_marker_rate"] = metrics.marker_rate(hyps, markers[lang])
         elif suite == "belebele":
             preds = [metrics.parse_choice(h) for h in hyps]
             entry["accuracy"] = metrics.accuracy(preds, [r["reference"] for r in rows])

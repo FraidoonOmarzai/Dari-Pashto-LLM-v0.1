@@ -19,11 +19,15 @@ How to use it step by step: `developments/PHASES/PHASE_1_GUIDE.md`.
 ## Decoding (identical for every model)
 System prompt "Answer in the language of the question.", temperature 0.3, top-p 0.9, max 512 new tokens, the model's own chat template, reasoning ("thinking") switched off where the model supports it.
 
-## GlotLID labels observed
-Fill in after running `uv run python -m eval.glotlid_check` in Phase 1:
+## Language ID (GlotLID)
 
-| Text | Top label(s) seen | Notes |
-| --- | --- | --- |
-| Afghan Dari | | |
-| Afghan Pashto | | |
-| Iranian Persian (if tested) | | |
+Checked on 2026-12-04 with `make glotlid` (cis-lmu/glotlid, fasttext-predict 0.9.2.4) on the AfghanEval dev references.
+
+| Language | Expected labels | Top label on dev references |
+|---|---|---|
+| Dari (prs_AF) | `fas_Arab` or `prs_Arab` | `fas_Arab` 71/71 |
+| Pashto (pbt_AF) | `pbt_Arab` | `pbt_Arab` 71/71 |
+
+GlotLID labels Afghan Dari as Persian (`fas_Arab`). It can confirm output is in the
+Persian family or in Pashto, but it cannot separate Dari from Iranian Farsi.
+Dialect is measured by `dialect_marker_rate` and by the human dialect rating.

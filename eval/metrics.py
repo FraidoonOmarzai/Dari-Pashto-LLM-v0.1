@@ -52,13 +52,41 @@ def english_match(output: str, aliases: list[str]) -> bool:
 
 def load_markers(path: Path = MARKERS_FILE, lang: str = "prs") -> list[str]:
     """Non-Afghan forms (e.g. Iranian Persian words) to flag in outputs."""
-    with path.open(encoding="utf-8") as f:
-        return [normalise(r["other_form"]) for r in csv.DictReader(f) if r["lang"] == lang]
+    # utf-8-sig: files saved by Excel start with an invisible BOM character
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        rows = [{(k or "").strip().lower(): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
+    missing = {"lang", "other_form"} - set(rows[0] if rows else {})
+    if missing:
+        raise ValueError(f"{path.name} needs the columns lang and other_form; missing {sorted(missing)}. "
+                         "Check the header line and that the file is comma-separated.")
+    return [normalise(r["other_form"]) for r in rows if r["lang"] == lang and r["other_form"]]
+
+
+# Suffixes that may follow a word without a space (Dari and Pashto). A marker matches a token only
+# if the rest of the token is one of these, so "پول" flags "پولها" but not "پولیس".
+_SUFFIXES = {"", "ها", "های", "ی", "ای", "ان", "ام", "ات", "اش", "م", "ت", "ش", "مان", "تان", "شان",
+             "یم", "ید", "ند", "ونه", "ې", "و", "ه", "ته", "کې"}
+
+
+def _tokens(text: str) -> list[str]:
+    return [t for t in _SPLIT.split(normalise(text)) if t]
 
 
 def has_marker(text: str, markers: list[str]) -> bool:
-    tokens = [t for t in _SPLIT.split(normalise(text)) if t]
-    return any(tok.startswith(m) for tok in tokens for m in markers)
+    """True if any marker occurs. Single words match whole tokens (plus a short suffix);
+    multi-word markers (e.g. "شیر آب") match the same words in a row."""
+    tokens = _tokens(text)
+    joined = " " + " ".join(tokens) + " "
+    for m in markers:
+        parts = _tokens(m)
+        if not parts:
+            continue
+        if len(parts) > 1:
+            if " " + " ".join(parts) + " " in joined:
+                return True
+        elif any(tok.startswith(parts[0]) and tok[len(parts[0]):] in _SUFFIXES for tok in tokens):
+            return True
+    return False
 
 
 def marker_rate(outputs: list[str], markers: list[str]) -> float:
