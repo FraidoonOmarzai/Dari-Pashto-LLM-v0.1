@@ -11,7 +11,7 @@ Written on 23–25 Dec 2026.
 | Objective | Target | Actual | Met? |
 | --- | --- | --- | --- |
 | AfghanEval | 200+ own items by 29 Nov | | |
-| Base model chosen | 3 Dec | | |
+| Base model chosen | 3 Dec | 12 Dec: both fine-tuned, release by ADR-001 rule | Late (9 days) |
 | Afghan Instruct | 1,000+ pairs by 10 Dec | | |
 | Launch bar | All "Must" lines | | |
 | Serving metrics | 19 Dec | | |

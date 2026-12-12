@@ -9,4 +9,5 @@ OPUS corpora,https://opus.nlpl.eu,per corpus,,Pashto; Persian,train,check each,c
 CC-100,https://data.statmt.org/cc-100/,Common Crawl terms,,Pashto,train,check,check,filter with GlotLID
 GlotLID,https://github.com/cisnlp/GlotLID,check repository,,1665 languages,tool,-,-,
 COMET (unbabel-comet 2.2.7 + model),https://github.com/Unbabel/COMET,check package and model card,,multilingual,eval metric,-,-,run in isolated uvx environment; record exact model and licence
-Base model (ADR-001),,,,multilingual,base; drafting,,,record exact version
+Qwen3-8B (base candidate; drafting),https://huggingface.co/Qwen/Qwen3-8B,Apache 2.0,2026-12-12,multilingual,base candidate; drafting,yes,yes,only model used for drafting (ADR-004)
+Llama 3.1 8B Instruct (base candidate),https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Llama 3.1 Community License,2026-12-12,multilingual,base candidate,yes (with licence and notice),yes (under 700M monthly users),name must start with Llama; show Built with Llama; Meta Acceptable Use Policy; outputs never used as training data

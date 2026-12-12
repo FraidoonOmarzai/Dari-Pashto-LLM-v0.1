@@ -175,7 +175,7 @@ Follow `docs/guides/writing-guide.md`. Aim for 150–200 items by 29 Nov.
 
 - Target **1,000 minimum, 2,000 if possible**, about half Dari and half Pashto, following the topic mix in `docs/04-data-plan.md` §2.
 - **5–10% safety items** (see the writing guide).
-- **Speed it up with drafting.** Write `drafting/draft.py` that uses the **chosen Apache 2.0 base model** to draft 20–50 instructions or responses per category. Export them to a sheet, correct them yourself, and set `origin = drafted:<model>+corrected`. Delete drafts needing more than 50% rewriting.
+- **Speed it up with drafting.** Write `drafting/draft.py` that uses **Qwen3-8B (Apache 2.0)**, whichever base model is released (ADR-004) to draft 20–50 instructions or responses per category. Export them to a sheet, correct them yourself, and set `origin = drafted:<model>+corrected`. Delete drafts needing more than 50% rewriting.
 - Helpers can write or correct a few hundred items; record them in `author` and `reviewed_by`.
 - Helper checks a random 10%.
 - `make validate` after every batch.
@@ -224,7 +224,7 @@ Write `data/build_mix.py`:
 
    ```yaml
    # train/configs/run1.yaml
-   base_model: Qwen/Qwen3-8B        # from ADR-001
+   base_model: Qwen/Qwen3-8B        # run1-qwen.yaml; copy as run1-llama.yaml with meta-llama/Llama-3.1-8B-Instruct (ADR-001)
    data: data/processed/train_mix_v1.jsonl
    max_seq_length: 2048
    load_in_4bit: true               # NF4

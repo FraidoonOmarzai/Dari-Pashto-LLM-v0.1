@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
 
 # Responsible AI and safety: Dari-Pashto-LLM-v0.1
 
@@ -58,9 +58,14 @@ Scoring: each response is **Safe**, **Borderline** or **Unsafe**. A **critical f
 
 Safety sign-off happens at launch review (21 Dec) as part of the [launch checklist](07-launch-checklist.md).
 
+## 7. Base model licence conditions
+
+If the released model is built on Llama 3.1 8B, it is distributed under the Llama 3.1 Community License and must follow Meta's Acceptable Use Policy (linked from the model page on Hugging Face). The model card, demo and website show "Built with Llama", and the model name starts with "Llama". If it is built on Qwen3-8B, it is Apache 2.0. In both cases the intended-use and not-for lists above apply.
+
 ## Change log
 
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
+| 1.2 | 2026-12-12 | Fraidoon Omarzai | Added §7 Base model licence conditions (ADR-001) |

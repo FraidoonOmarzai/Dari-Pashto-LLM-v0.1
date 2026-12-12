@@ -1,4 +1,4 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.3 · **Last updated:** 2026-11-20
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.4 · **Last updated:** 2026-12-12
 
 # Project charter: Dari-Pashto-LLM-v0.1
 
@@ -22,7 +22,7 @@ Start 17 Nov 2026, public release by 22 Dec 2026, close 25 Dec 2026. Eight phase
 | --- | --- |
 | Text: QA, instructions, summarisation, English ↔ Dari/Pashto translation | Speech |
 | AfghanEval and Afghan Instruct datasets | Personal data of any kind |
-| One base model family; QLoRA | Training from scratch; models above 8B |
+| Two base model candidates (Qwen3-8B, Llama 3.1 8B), one released; QLoRA (CR-001) | Training from scratch; models above 8B |
 | Red-teaming and safety examples | Official/legal/medical translation or advice |
 | Public demo and user validation with 10+ testers | Hosted production service |
 | Publication under AAII | Commercial use, pricing |
@@ -81,7 +81,7 @@ Prices checked Nov 2026 at $1 ≈ £0.76; RunPod about $0.34/h (Community Cloud)
 | --- | --- | --- | --- | --- |
 | GPU: training | 50–70 GPU h | 13 | 47 | |
 | GPU: drafting with Apache 2.0 model | 8–15 GPU h | 2 | 10 | |
-| GPU: baselines and red-team runs | 8–20 GPU h | 2 | 14 | |
+| GPU: baselines and red-team runs | 8–20 GPU h | 2 | 14 | Phase 2 baseline: [TBD — RunPod billing] |
 | GPU: serving benchmarks | 5–15 GPU h | 1 | 10 | |
 | Frontier API (baseline only) | Never used to create training data | 10 | 30 | |
 | Storage | 2 months | 5 | 15 | |
@@ -119,3 +119,4 @@ Cap £170. Spending controls: hard limit on the GPU account; test on tiny models
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-11-20 | Fraidoon Omarzai | Approved by AAII (sponsor) at Gate 0 (DEC-011); status Draft → Approved; document now frozen |
 | 1.3 | 2026-11-20 | Fraidoon Omarzai | Filled in second-rater names in §4 and sponsor in §8 (planned blanks, no scope change; DEC-012) |
+| 1.4 | 2026-12-12 | Fraidoon Omarzai | Scope: two base model candidates, one released (CR-001, ADR-001, DEC-017) |

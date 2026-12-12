@@ -1,7 +1,7 @@
 ---
-license: apache-2.0   # confirm against the base model (ADR-001)
+license: apache-2.0   # if Qwen3-8B is released; if Llama 3.1 8B: license: llama3.1 (decided after Phase 4, ADR-001)
 language: [prs, pbt, en]
-base_model: TBD (ADR-001)
+base_model: TBD after Phase 4 (Qwen/Qwen3-8B or meta-llama/Llama-3.1-8B-Instruct, ADR-001)
 tags: [dari, pashto, afghanistan, low-resource, qlora]
 ---
 

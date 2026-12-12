@@ -1,4 +1,4 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor), second raters · **Version:** 1.2 · **Last updated:** 2026-11-20
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor), second raters · **Version:** 1.3 · **Last updated:** 2026-12-12
 
 # Product requirements: Dari-Pashto-LLM-v0.1
 
@@ -71,7 +71,7 @@ Full definitions are in the [evaluation plan](05-evaluation-plan.md).
 
 | Question | Owner | Due |
 | --- | --- | --- |
-| Which base model? (ADR-001) | Lead | 3 Dec 2026 |
+| Which base model? Resolved 12 Dec: fine-tune Qwen3-8B and Llama 3.1 8B, release the better (ADR-001) | Lead | Closed |
 | Which NGO or community group can join user testing? | Lead | 10 Dec 2026 |
 
 ## Change log
@@ -81,3 +81,4 @@ Full definitions are in the [evaluation plan](05-evaluation-plan.md).
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-11-20 | Fraidoon Omarzai | Approved by AAII (sponsor) at Gate 0 (DEC-011); status Draft → Approved; document now frozen |
+| 1.3 | 2026-12-12 | Fraidoon Omarzai | Open question on base model closed (ADR-001, CR-001). "Better than its base model" means the base of the released model |

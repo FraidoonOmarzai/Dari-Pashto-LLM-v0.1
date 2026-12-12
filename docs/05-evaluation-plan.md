@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
 
 # Evaluation plan: Dari-Pashto-LLM-v0.1
 
@@ -10,10 +10,10 @@ Every model is scored on the same AfghanEval splits with automatic metrics and b
 
 | Model | Why |
 | --- | --- |
-| Base model (from ADR-001) | The improvement we claim is over this |
+| Base model of the released candidate (Qwen3-8B or Llama 3.1 8B, ADR-001) | The improvement we claim is over this. Baseline scores: `eval/outputs/base-qwen3-8b`, `eval/outputs/base-llama31-8b` (12 Dec) |
 | 1–2 other open models of similar size | Shows where v0.1 stands among open options |
 | 1 frontier API model | Reference ceiling only; not a target |
-| AAII v0.1 candidate(s) | Each training run |
+| AAII v0.1 candidates | One per base model (Qwen3-8B, Llama 3.1 8B), dev split only; only the chosen one is run on the hidden test split |
 | AAII v0.1 quantised (AWQ, GGUF) | What users actually run |
 
 ## 2. Test sets
@@ -78,3 +78,4 @@ Results go in the model card and README: one table per language, base vs v0.1 vs
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
+| 1.2 | 2026-12-12 | Fraidoon Omarzai | Models table: two base candidates, one released (ADR-001, CR-001). Launch bar unchanged |

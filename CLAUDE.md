@@ -64,7 +64,7 @@ Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not 
 - `redteam/` is private and git-ignored (Phase 6).
 
 ### drafting/ — Phases 1 and 3
-- Drafting uses only the Apache 2.0 base model chosen in ADR-001 (e.g. Qwen3). Never call OpenAI, Gemini, Anthropic or Llama models here.
+- Drafting uses only Qwen3 (Apache 2.0), even though Llama 3.1 8B is a base candidate (ADR-001, ADR-004). Never call OpenAI, Gemini, Anthropic or Llama models here.
 - Output goes to a spreadsheet/CSV for the native speaker to correct; nothing is written straight into datasets/.
 - Every drafted item carries `origin = drafted:<model-id>+corrected` once corrected.
 - Draft by category and language in batches of 20–50, following the topic mix in `docs/04-data-plan.md` §2.

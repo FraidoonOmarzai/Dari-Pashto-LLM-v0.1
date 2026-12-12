@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Technical reviewer (optional), AAII · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Technical reviewer (optional), AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
 
 # Technical design: Dari-Pashto-LLM-v0.1
 
@@ -34,7 +34,7 @@ QLoRA fine-tune of a 7–8B Apache 2.0 open model on Afghan Instruct plus filter
 
 | Component | Choice | Notes |
 | --- | --- | --- |
-| Base model | Qwen3-8B (provisional; final in ADR-001) | Apache 2.0; strong multilingual base. Alternatives benchmarked: Llama 3.1 8B (community licence), a Gemma model (check terms) |
+| Base model | Two candidates, both fine-tuned: Qwen3-8B (Apache 2.0) and Llama 3.1 8B Instruct (Llama 3.1 Community Licence). Release the better on dev (ADR-001) | Baseline 12 Dec: Llama much stronger at writing Dari and Pashto; Qwen understands well but loops and mixes languages |
 | Fine-tuning | QLoRA: PEFT + TRL SFT, bitsandbytes 4-bit NF4 | ADR-002 |
 | Language ID | GlotLID | Separates Pashto and Persian; Dari vs Iranian Persian also checked with `eval/dialect_markers.csv` |
 | Data versioning | DVC (remote: cloud bucket or local drive) | Every dataset version hashed |
@@ -55,7 +55,7 @@ QLoRA fine-tune of a 7–8B Apache 2.0 open model on Afghan Instruct plus filter
 | Epochs | 2 | 1–3 |
 | Max sequence length | 2,048 tokens | — |
 | Effective batch size | 32 (gradient accumulation) | 16–64 |
-| Chat template | Base model's own template | — |
+| Chat template | Each base model's own template (Qwen3 with thinking disabled; Llama 3.1) | — |
 | Data mix | Afghan Instruct ~40% (seen 2–3×), Aya Pashto ~20%, filtered parallel ~25%, English OASST1 ~15% | Run 2 and 3 vary the mix |
 
 **Planned runs:** run 1 default; run 2 heavier Afghan Instruct weighting; run 3 best of runs 1–2 with tuned rank or learning rate. Each run is evaluated on the AfghanEval **dev** split only. The hidden test split is used once, on the final candidate.
@@ -93,7 +93,7 @@ Before training, measure tokens per word for Dari and Pashto with each candidate
 
 | Question | Resolved by |
 | --- | --- |
-| Final base model | ADR-001 (3 Dec) |
+| Final base model | Both fine-tuned; release model chosen on dev results by the ADR-001 rule (17 Dec) |
 | Final data mix | Run results (17 Dec) |
 
 ## Change log
@@ -102,3 +102,4 @@ Before training, measure tokens per word for Dari and Pashto with each candidate
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
+| 1.2 | 2026-12-12 | Fraidoon Omarzai | Base model section updated after the Phase 2 baseline (ADR-001, CR-001) |

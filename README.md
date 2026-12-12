@@ -14,7 +14,7 @@ General AI models write Dari with Iranian Persian words and produce unnatural Pa
 | ----- | --------------------------------------------------------- | -------------------- |
 | 0     | Project set-up, documents, repo                           | ✅ Done              |
 | 1     | AfghanEval v0.1 (200 native items) and evaluation harness | ✅ Done (4 Dec 2026) |
-| 2     | Baseline evaluation of existing models                    | ⏳ Next              |
+| 2     | Baseline evaluation of existing models                    | ⏳ Base model decided (ADR-001); human ratings pending |
 | 3     | Afghan Instruct dataset                                   | ⏳ Started           |
 | 4     | QLoRA fine-tuning                                         | Not started          |
 | 5     | Final evaluation and safety                               | Not started          |
@@ -25,7 +25,7 @@ General AI models write Dari with Iranian Persian words and produce unnatural Pa
 
 | Output                   | What it is                                                                                     | Licence                                      |
 | ------------------------ | ---------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| **Dari-Pashto-LLM-v0.1** | 7–8B open model fine-tuned for Afghan Dari and Pashto; full, AWQ (GPU) and GGUF (CPU) versions | Follows the base model (Apache 2.0 if Qwen3) |
+| **Dari-Pashto-LLM-v0.1** | 7–8B open model fine-tuned for Afghan Dari and Pashto; full, AWQ (GPU) and GGUF (CPU) versions | Apache 2.0 if built on Qwen3-8B; Llama 3.1 Community Licence ("Built with Llama") if built on Llama 3.1 8B. Decided after training (ADR-001) |
 | **Afghan Instruct v0.1** | 1,000–2,000 instruction–response pairs written or corrected by native speakers                 | CC BY 4.0                                    |
 | **AfghanEval v0.1**      | Benchmark for Afghan Dari and Pashto: QA, instructions, summarisation, translation, dialect    | CC BY 4.0 (own items)                        |
 | **Code**                 | Evaluation harness, training, serving (vLLM + FastAPI + Docker), demo                          | Apache 2.0                                   |

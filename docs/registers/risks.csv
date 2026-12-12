@@ -14,3 +14,5 @@ R12,GPU cost overrun or memory failures,Low,Low,4-bit QLoRA; spending cap; test 
 R13,Scope creep,High,Medium,later.md; change requests,Lead and sponsor,Open,2026-11-17
 R14,Harmful output from public demo,Medium,High,Disclaimer; system prompt; takedown within 24 h,Lead,Open,2026-11-17
 R15,Phase 2 baseline about 4 days late,Medium,Medium,Run baselines on the GPU over the weekend of 5–6 Dec; overlap with Phase 3,FO,Open,2026-12-04
+R16,Two training runs do not fit in Phase 4,Medium,Medium,Train Llama first (stronger baseline); Qwen second; same data and settings,Lead,Open,2026-12-12
+R17,Released model is Llama-licensed; name and attribution conditions missed,Low,Medium,Licence checklist in launch review: name starts with Llama; notice file; Built with Llama on card demo and site,Lead,Open,2026-12-12
