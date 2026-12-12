@@ -17,4 +17,4 @@ The Phase 2 baseline showed Llama 3.1 8B writes Dari (+29 chrF++) and Pashto (+1
 | Risks | Released model may carry the Llama licence (name must start with "Llama", "Built with Llama", Meta Acceptable Use Policy). See R16, R17 |
 
 ## Decision
-Approved by Fraidoon Omarzai (sponsor) on 2026-12-12. Logged as DEC-017.
+Approved by Fraidoon Omarzai (sponsor, co-founder of AAII) on 2026-12-12. Logged as DEC-017.

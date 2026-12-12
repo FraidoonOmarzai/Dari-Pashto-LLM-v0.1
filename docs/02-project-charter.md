@@ -1,4 +1,4 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.4 · **Last updated:** 2026-12-12
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.5 · **Last updated:** 2026-12-12
 
 # Project charter: Dari-Pashto-LLM-v0.1
 
@@ -48,7 +48,7 @@ Writing Afghan Instruct pairs runs about 1 hour a day from 21 Nov, alongside Pha
 
 | Role | Who | Responsibility | Time |
 | --- | --- | --- | --- |
-| Sponsor | AAII | Approves PRD, charter, launch, changes | ~30 min/week |
+| Sponsor | Fraidoon Omarzai, co-founder of AAII (on behalf of AAII) | Approves PRD, charter, launch, changes | ~30 min/week |
 | Project lead, lead native speaker | Fraidoon Omarzai (Dari and Pashto) | Everything technical; writing and rating; documents | 25–35 h/week |
 | Second raters | Said Arif (Pashto); Jalaluddin (Dari); Naheed (Dari and Pashto). Native speakers from the AAII team and family | 20% sample checks; blind ratings; red-team help | 3–5 h each |
 | User testers | 10+ Afghan volunteers | Try the demo; anonymous feedback form | ~30 min each |
@@ -120,3 +120,4 @@ Cap £170. Spending controls: hard limit on the GPU account; test on tiny models
 | 1.2 | 2026-11-20 | Fraidoon Omarzai | Approved by AAII (sponsor) at Gate 0 (DEC-011); status Draft → Approved; document now frozen |
 | 1.3 | 2026-11-20 | Fraidoon Omarzai | Filled in second-rater names in §4 and sponsor in §8 (planned blanks, no scope change; DEC-012) |
 | 1.4 | 2026-12-12 | Fraidoon Omarzai | Scope: two base model candidates, one released (CR-001, ADR-001, DEC-017) |
+| 1.5 | 2026-12-12 | Fraidoon Omarzai | §4: sponsor named as Fraidoon Omarzai, co-founder of AAII (DEC-018) |
