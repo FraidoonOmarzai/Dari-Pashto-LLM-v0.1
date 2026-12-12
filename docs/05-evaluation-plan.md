@@ -1,10 +1,10 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.3 · **Last updated:** 2026-12-13
 
 # Evaluation plan: Dari-Pashto-LLM-v0.1
 
 ## TL;DR
 
-Every model is scored on the same AfghanEval splits with automatic metrics and blind native-speaker ratings. The launch bar is fixed **before training starts (11 Dec)** and is not changed afterwards to fit the results.
+Every model is scored on the same AfghanEval splits with automatic metrics and blind native-speaker ratings. The launch bar is fixed **before training starts (19 Dec)** and is not changed afterwards to fit the results.
 
 ## 1. Models compared
 
@@ -79,3 +79,4 @@ Results go in the model card and README: one table per language, base vs v0.1 vs
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-12-12 | Fraidoon Omarzai | Models table: two base candidates, one released (ADR-001, CR-001). Launch bar unchanged |
+| 1.3 | 2026-12-13 | Fraidoon Omarzai | Launch bar fixed before training starts on 19 Dec (CR-002). Launch bar unchanged |

@@ -2,7 +2,7 @@
 
 **An open language model, instruction dataset and benchmark for Afghan Dari and Afghan Pashto, from the Afghanistan Artificial Intelligence Institute (AAII).**
 
-> > Status: in development · Phase 1 of 7 complete (4 Dec 2026) · Release planned 22 December 2026 as a v0.1 research preview
+> Status: in development · Phase 2 of 7 complete (13 Dec 2026) · Release planned 27 December 2026 as a v0.1 research preview
 
 ## Why this exists
 
@@ -10,16 +10,16 @@ General AI models write Dari with Iranian Persian words and produce unnatural Pa
 
 ## Progress
 
-| Phase | What                                                      | Status               |
-| ----- | --------------------------------------------------------- | -------------------- |
-| 0     | Project set-up, documents, repo                           | ✅ Done              |
-| 1     | AfghanEval v0.1 (200 native items) and evaluation harness | ✅ Done (4 Dec 2026) |
-| 2     | Baseline evaluation of existing models                    | ⏳ Base model decided (ADR-001); human ratings pending |
-| 3     | Afghan Instruct dataset                                   | ⏳ Started           |
-| 4     | QLoRA fine-tuning                                         | Not started          |
-| 5     | Final evaluation and safety                               | Not started          |
-| 6     | Packaging and serving                                     | Not started          |
-| 7     | Release and close-out                                     | Not started          |
+| Phase | What | Dates (2026) | Status |
+| --- | --- | --- | --- |
+| 0 | Initiation: documents, repo, approvals | 17–20 Nov | ✅ Done |
+| 1 | Benchmark: AfghanEval v0.1 and evaluation harness | 21 Nov – 4 Dec | ✅ Done |
+| 2 | Baseline: score existing models, choose base model | 5–13 Dec | ✅ Done |
+| 3 | Data: Afghan Instruct and training mix, frozen | 14–18 Dec | ⏳ In progress |
+| 4 | Training: QLoRA on Qwen3-8B and Llama 3.1 8B | 19–21 Dec | Not started |
+| 5 | Serving: AWQ, GGUF, vLLM, FastAPI, Docker | 22 Dec | Not started |
+| 6 | Validation and launch: red-team, user test, release | 23–27 Dec | Not started |
+| 7 | Close-out | 28–29 Dec | Not started |
 
 ## What you get
 

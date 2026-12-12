@@ -60,12 +60,12 @@ When all 11 are done, Phase 0 is complete and Phase 1 (Benchmark) starts on Satu
 | `docs/01-prd.md` | AI lab | **Product requirements:** the real problem, users and use cases, goals, non-goals, requirements, success metrics | Frozen after approval |
 | `docs/02-project-charter.md` | Project management | **Charter:** objectives with dates, scope, 8 phases, roles and RACI, communication, budget, gates, cut order, change control, approval table | Frozen after approval |
 | `docs/03-technical-design.md` | AI lab | **Design doc:** architecture, components, training settings, tokenizer check, reproducibility, alternatives rejected | Frozen after review; changes via ADRs |
-| `docs/04-data-plan.md` | AI lab | Both datasets, topic mix, sources and licence rules, creation process, quality controls, privacy, JSON schemas, data freeze on 10 Dec | Living until 10 Dec, then frozen |
-| `docs/05-evaluation-plan.md` | AI lab | Models compared, test sets, metrics, blind rating protocol, decoding settings, **launch bar** | Frozen before training starts (11 Dec) |
+| `docs/04-data-plan.md` | AI lab | Both datasets, topic mix, sources and licence rules, creation process, quality controls, privacy, JSON schemas, data freeze on 18 Dec | Living until 18 Dec, then frozen |
+| `docs/05-evaluation-plan.md` | AI lab | Models compared, test sets, metrics, blind rating protocol, decoding settings, **launch bar** | Frozen before training starts (19 Dec) |
 | `docs/06-responsible-ai-safety.md` | AI lab | Intended use, harm assessment, 100-prompt red-team plan, mitigations, takedown | Living until launch |
-| `docs/07-launch-checklist.md` | Both | Every box that must be ticked before release on 22 Dec | Completed at launch review (21 Dec) |
+| `docs/07-launch-checklist.md` | Both | Every box that must be ticked before release on 27 Dec | Completed at launch review (26 Dec) |
 | `docs/08-operations-runbook.md` | AI lab | What runs in public, routine checks, incident levels, self-hosting quick start | Living |
-| `docs/09-close-out.md` | Project management | Results vs plan, impact, time and cost, retrospective, Gate 1 sign-off | Written 23–25 Dec |
+| `docs/09-close-out.md` | Project management | Results vs plan, impact, time and cost, retrospective, Gate 1 sign-off | Written 28–29 Dec |
 | `docs/later.md` | Project management | Ideas that are out of scope. Write them down here instead of doing them | Append only |
 
 **Frozen** means: once approved, you do not rewrite it. If reality changes, you write an ADR (technical) or a change request (scope, budget, dates), and add a line to the document's change log. That is how labs keep an honest record of plan versus reality.
@@ -87,7 +87,7 @@ One short file per important technical decision. Never deleted; replaced decisio
 | File | Decision | Status |
 | --- | --- | --- |
 | `000-template.md` | Template for new ADRs | — |
-| `001-base-model.md` | Which base model (Qwen3-8B vs Llama 3.1 8B vs Gemma), with a table to fill from the baseline | **Proposed**: decide by 3 Dec |
+| `001-base-model.md` | Which base model (Qwen3-8B vs Llama 3.1 8B vs Gemma), with a table to fill from the baseline | **Accepted** (12 Dec): fine-tune Qwen3-8B and Llama 3.1 8B, release the better |
 | `002-fine-tuning-method.md` | QLoRA instead of full fine-tuning | Accepted |
 | `003-serving-stack.md` | vLLM + FastAPI + Docker for GPUs, GGUF for CPUs | Accepted |
 | `004-training-data-policy.md` | Draft only with Apache 2.0 models; never GPT, Gemini, Claude or Llama outputs | Accepted |
@@ -232,3 +232,4 @@ Branch names: `docs/<name>` for documents, `data/<name>` for datasets, `feat/<na
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-18 | Fraidoon Omarzai | First version |
+| 1.1 | 2026-12-13 | Fraidoon Omarzai | Forward dates moved to the new schedule (CR-002); ADR-001 accepted (CR-001) |

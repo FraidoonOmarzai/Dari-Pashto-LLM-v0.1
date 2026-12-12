@@ -85,6 +85,8 @@ class OpenAICompatBackend:
         disable_thinking: bool = False,
         max_retries: int = 5,
         timeout: int = 120,
+        send_sampling: bool = True,
+        max_tokens: int = MAX_NEW_TOKENS,
     ):
         self.model = model
         self.url = base_url.rstrip("/") + "/chat/completions"
@@ -92,15 +94,15 @@ class OpenAICompatBackend:
         self.disable_thinking = disable_thinking
         self.max_retries = max_retries
         self.timeout = timeout
+        # Some hosted APIs reject temperature/top_p (e.g. Claude 4.7+ and Claude 5 models)
+        self.send_sampling = send_sampling
+        self.max_tokens = max_tokens
 
     def generate(self, messages: list[dict]) -> str:
-        body = {
-            "model": self.model,
-            "messages": messages,
-            "temperature": TEMPERATURE,
-            "top_p": TOP_P,
-            "max_tokens": MAX_NEW_TOKENS,
-        }
+        body = {"model": self.model, "messages": messages, "max_tokens": self.max_tokens}
+        if self.send_sampling:
+            body["temperature"] = TEMPERATURE
+            body["top_p"] = TOP_P
         if self.disable_thinking:  # vLLM-served reasoning models such as Qwen3
             body["chat_template_kwargs"] = {"enable_thinking": False}
         data = json.dumps(body).encode("utf-8")
@@ -113,7 +115,7 @@ class OpenAICompatBackend:
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
                     payload = json.loads(resp.read().decode("utf-8"))
-                return clean(payload["choices"][0]["message"]["content"])
+                return clean(payload["choices"][0]["message"].get("content") or "")
             except urllib.error.HTTPError as exc:
                 if exc.code in (429, 500, 502, 503, 504) and attempt < self.max_retries - 1:
                     time.sleep(delay)
@@ -131,7 +133,8 @@ class OpenAICompatBackend:
 
 
 def make_backend(kind: str, model: str, base_url: str | None = None, api_key_env: str = "EVAL_API_KEY",
-                 disable_thinking: bool = False):
+                 disable_thinking: bool = False, send_sampling: bool = True,
+                 max_tokens: int = MAX_NEW_TOKENS):
     if kind == "echo":
         return EchoBackend(model)
     if kind == "hf":
@@ -139,5 +142,6 @@ def make_backend(kind: str, model: str, base_url: str | None = None, api_key_env
     if kind == "openai":
         if not base_url:
             raise ValueError("--base-url is required for the openai backend")
-        return OpenAICompatBackend(model, base_url, api_key_env, disable_thinking)
+        return OpenAICompatBackend(model, base_url, api_key_env, disable_thinking,
+                                   send_sampling=send_sampling, max_tokens=max_tokens)
     raise ValueError(f"Unknown backend: {kind}")

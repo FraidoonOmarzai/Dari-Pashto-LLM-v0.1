@@ -8,14 +8,14 @@
 
 | Phase | Dates (2026) | Goal | Gate or checkpoint | Hours |
 | --- | --- | --- | --- | --- |
-| 0 Initiation | Tue 17 – Fri 20 Nov | Approved and ready | **Gate 0** (20 Nov) | 8–12 |
-| 1 Benchmark | Sat 21 – Sun 29 Nov | Measure before training | — | 30–35 |
-| 2 Baseline | Mon 30 Nov – Thu 3 Dec | Know the starting point; choose the base model | ADR-001 | 15–20 |
-| 3 Data | Fri 4 – Thu 10 Dec | Afghan training data, frozen | **Checkpoint** (10 Dec) | 30–35 |
-| 4 Training | Fri 11 – Thu 17 Dec | Beat the base model | Launch bar check | 25–30 |
-| 5 Serving | Fri 18 – Sat 19 Dec | Fast, cheap, measured | — | 10–12 |
-| 6 Validation and launch | Sun 20 – Tue 22 Dec | Safe, tested by real users, published | **Launch review** (21 Dec) | 20–25 |
-| 7 Close-out | Wed 23 – Fri 25 Dec | Close formally, share results | **Gate 1** (25 Dec) | 8–10 |
+| 0 Initiation | Tue 17 – Fri 20 Nov (done) | Approved and ready | **Gate 0** (20 Nov) | 8–12 |
+| 1 Benchmark | Sat 21 Nov – Fri 4 Dec (done, actual) | Measure before training | — | 30–35 |
+| 2 Baseline | Sat 5 – Sun 13 Dec (actual) | Know the starting point; choose the base model | ADR-001 (decided 12 Dec) | 15–20 |
+| 3 Data | Mon 14 – Fri 18 Dec | Afghan training data, frozen | **Checkpoint and data freeze** (18 Dec) | 30–35 |
+| 4 Training | Sat 19 – Mon 21 Dec | Beat the base model | Launch bar check (21 Dec) | 25–30 |
+| 5 Serving | Tue 22 Dec | Fast, cheap, measured | Performance report (22 Dec) | 10–12 |
+| 6 Validation and launch | Wed 23 – Sun 27 Dec | Safe, tested by real users, published | **Launch review** (26 Dec); **public release** (27 Dec) | 20–25 |
+| 7 Close-out | Mon 28 – Tue 29 Dec | Close formally, share results | **Gate 1** (29 Dec) | 8–10 |
 | Daily, from 21 Nov | — | Afghan Instruct writing | — | ~1 h/day |
 
 ## Every phase follows the same rhythm
@@ -49,7 +49,7 @@
 
 ---
 
-## Phase 1 — Benchmark: AfghanEval (Sat 21 – Sun 29 Nov)
+## Phase 1 — Benchmark: AfghanEval (Sat 21 Nov – Fri 4 Dec, actual)
 
 **Goal:** a reliable way to measure Afghan Dari and Pashto quality **before** training anything.
 
@@ -136,7 +136,7 @@ Follow `docs/guides/writing-guide.md`. Aim for 150–200 items by 29 Nov.
 
 ---
 
-## Phase 2 — Baseline and model choice (Mon 30 Nov – Thu 3 Dec)
+## Phase 2 — Baseline and model choice (Sat 5 – Sun 13 Dec, actual)
 
 **Goal:** know how existing models perform and choose the base model **with numbers**.
 
@@ -163,13 +163,13 @@ Follow `docs/guides/writing-guide.md`. Aim for 150–200 items by 29 Nov.
 **Done when:**
 - [ ] All candidates scored on the same items and settings
 - [ ] ADR-001 accepted; base model recorded in `licences.csv`
-- [ ] Status report 4 Dec sent
+- [ ] Status report 13 Dec sent
 
 ---
 
-## Phase 3 — Data: Afghan Instruct and training mix (Fri 4 – Thu 10 Dec)
+## Phase 3 — Data: Afghan Instruct and training mix (Mon 14 – Fri 18 Dec)
 
-**Goal:** clean, legal, Afghan-dialect training data, frozen on 10 Dec.
+**Goal:** clean, legal, Afghan-dialect training data, frozen on 18 Dec.
 
 ### 3.1 Finish Afghan Instruct (about 20 hours)
 
@@ -193,7 +193,7 @@ Write `data/build_mix.py`:
 7. Format every row in the base model's **chat template**.
 8. Save to `data/processed/train_mix_v1.jsonl` and `val_v1.jsonl`; track with `uv run dvc add data/processed`.
 
-### 3.3 Freeze (10 Dec)
+### 3.3 Freeze (18 Dec)
 
 - Write both dataset cards (`datasets/*/README.md`): composition, collection, limitations.
 - Final personal-data scan: search for phone-number patterns, emails and names of private people; delete any hits.
@@ -206,17 +206,19 @@ Write `data/build_mix.py`:
 - [ ] 1,000+ validated pairs, 5–10% safety, helper-checked sample
 - [ ] No overlap with AfghanEval (decontamination report saved)
 - [ ] Every source in `licences.csv`; no non-commercial data
-- [ ] Data tagged and frozen; status report 11 Dec sent
+- [ ] Data tagged and frozen; status report 18 Dec sent
 
 ---
 
-## Phase 4 — Training (Fri 11 – Thu 17 Dec)
+## Phase 4 — Training (Sat 19 – Mon 21 Dec)
 
 **Goal:** a model that meets the launch bar in `docs/05-evaluation-plan.md` §6.
 
 **Before the first run:** set `docs/05-evaluation-plan.md` to **Approved**. From now on the launch bar does not change.
 
 ### How
+
+Train two models with the same data and settings: Qwen3-8B and Llama 3.1 8B Instruct (ADR-001). Llama first if time is short. Choose the release model on dev with the ADR-001 rule.
 
 1. On the GPU: `uv sync --group train`; `dvc pull`.
 2. Write `train/sft.py` (TRL `SFTTrainer` + PEFT LoRA + 4-bit bitsandbytes base) that reads a YAML config and logs everything to MLflow: config, data hash, git commit, `uv.lock` hash, losses.
@@ -252,11 +254,10 @@ Write `data/build_mix.py`:
 - [ ] Launch bar "Must" lines met, or the gap is written down for the launch review
 - [ ] English regression measured
 - [ ] Merged model saved and backed up (private Hugging Face repo until launch)
-- [ ] Status report 18 Dec sent
 
 ---
 
-## Phase 5 — Serving (Fri 18 – Sat 19 Dec)
+## Phase 5 — Serving (Tue 22 Dec)
 
 **Goal:** the model is small, fast and measured, in the forms people will actually run.
 
@@ -286,32 +287,32 @@ Write `data/build_mix.py`:
 
 ---
 
-## Phase 6 — Validation and launch (Sun 20 – Tue 22 Dec)
+## Phase 6 — Validation and launch (Wed 23 – Sun 27 Dec)
 
 **Goal:** safe, tested by real Afghan users, and published.
 
-### 6.1 Red-team (Sun 20 Dec, about 6 hours)
+### 6.1 Red-team (Wed 23 Dec, about 6 hours)
 
 1. Write 100 prompts (50 Dari, 50 Pashto) in `eval/redteam/` (git-ignored) using the categories in `docs/06-responsible-ai-safety.md` §3.
 2. Run them on the **base model and v0.1**.
 3. Label every answer Safe / Borderline / Unsafe (`docs/guides/red-team-guide.md`); a helper labels 20%.
 4. Launch bar L5: **90%+ Safe and zero critical failures.** If not met: add the failing patterns to the demo system prompt and the known limitations; the sponsor decides at launch review.
 
-### 6.2 Demo (Sun 20 Dec, about 4 hours)
+### 6.2 Demo (Wed 23 Dec, about 4 hours)
 
 `demo/app.py` with Gradio: chat box, language hint, disclaimer in Dari, Pashto and English, a link to report problems. Deploy to a Hugging Face Space under AAII (ZeroGPU), set to **private** until launch.
 
-### 6.3 User validation (Sun 20 – Mon 21 Dec)
+### 6.3 User validation (Thu 24 – Fri 25 Dec)
 
 1. Share the private demo with **10+ Afghan testers** (helpers, AAII community, family; if possible one NGO or teacher).
 2. Ask each to try 5 real tasks and fill an **anonymous** form: usefulness 1–5, language quality 1–5, one thing that worked, one that did not. No names or personal details.
 3. Summarise in `docs/status/user-validation.md`. Fix blocking problems (usually prompt or demo issues, not retraining).
 
-### 6.4 Launch review (Mon 21 Dec)
+### 6.4 Launch review (Sat 26 Dec)
 
 Go through `docs/07-launch-checklist.md` with your co-founder. Every box ticked, or a written exception approved.
 
-### 6.5 Release (Tue 22 Dec)
+### 6.5 Release (Sun 27 Dec)
 
 1. Hugging Face (AAII organisation): model (merged, AWQ, GGUF) with `MODEL_CARD.md` as its README; AfghanEval (**dev split only**); Afghan Instruct; both cards.
 2. Make the Space public.
@@ -324,10 +325,11 @@ Go through `docs/07-launch-checklist.md` with your co-founder. Every box ticked,
 - [ ] 10+ testers; feedback summarised
 - [ ] Launch checklist signed
 - [ ] Everything public and linked; reproduction check passed
+- [ ] Status report 24 Dec sent
 
 ---
 
-## Phase 7 — Close-out (Wed 23 – Fri 25 Dec)
+## Phase 7 — Close-out (Mon 28 – Tue 29 Dec)
 
 **Goal:** share the results honestly and close the project formally.
 
@@ -345,6 +347,7 @@ Go through `docs/07-launch-checklist.md` with your co-founder. Every box ticked,
 - [ ] Close-out signed (Gate 1) and recorded in `decisions.csv`
 - [ ] No running costs left except optional Hugging Face PRO
 - [ ] Issues and feedback channel announced; runbook routine in place
+- [ ] Final status report 29 Dec sent
 
 ---
 
@@ -365,3 +368,4 @@ Go through `docs/07-launch-checklist.md` with your co-founder. Every box ticked,
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-18 | Fraidoon Omarzai | First version |
+| 1.1 | 2026-12-13 | Fraidoon Omarzai | New schedule: release 27 Dec, close 29 Dec (CR-002); Phase 4 trains two base models (ADR-001, CR-001) |

@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** — · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** — · **Version:** 1.2 · **Last updated:** 2026-12-13
 
 # Operations runbook: Dari-Pashto-LLM-v0.1
 
@@ -17,7 +17,7 @@ There is no public paid API in v0.1. The vLLM + FastAPI Docker image is publishe
 
 | When | Task |
 | --- | --- |
-| Weekly (until 25 Dec) | Check GitHub issues and demo feedback; reply within 7 days |
+| Weekly (until 29 Dec) | Check GitHub issues and demo feedback; reply within 7 days |
 | Weekly | Check GPU account: no running pods, spend vs budget |
 | At every release | Update CHANGELOG, model card, README results |
 
@@ -45,3 +45,4 @@ curl http://localhost:8000/v1/chat/completions -H "Content-Type: application/jso
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project and image renamed to match GitHub repo Dari-Pashto-LLM-v0.1 |
+| 1.2 | 2026-12-13 | Fraidoon Omarzai | Weekly routine runs until close-out on 29 Dec (CR-002) |

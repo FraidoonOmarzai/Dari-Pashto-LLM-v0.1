@@ -9,8 +9,8 @@ All project documents live here, in Markdown, next to the code. This is how AI l
 | 01 | [Product requirements (PRD)](01-prd.md) | What real problem we solve, for whom, and how we know it worked | Frozen after approval | Approved |
 | 02 | [Project charter](02-project-charter.md) | Scope, schedule, roles, budget, gates, change control, approval | Frozen after approval | Approved |
 | 03 | [Technical design doc](03-technical-design.md) | How it is built and why, with alternatives | Frozen after review; ADRs record later changes | Draft |
-| 04 | [Data plan](04-data-plan.md) | Datasets, sources, licences, annotation, quality, privacy | Living until data freeze (10 Dec) | Draft |
-| 05 | [Evaluation plan](05-evaluation-plan.md) | Metrics, test sets, baselines, blind rating, launch bar | Frozen before training starts (11 Dec) | Draft |
+| 04 | [Data plan](04-data-plan.md) | Datasets, sources, licences, annotation, quality, privacy | Living until data freeze (18 Dec) | Draft |
+| 05 | [Evaluation plan](05-evaluation-plan.md) | Metrics, test sets, baselines, blind rating, launch bar | Frozen before training starts (19 Dec) | Draft |
 | 06 | [Responsible AI and safety](06-responsible-ai-safety.md) | Harms, red-teaming, mitigations, intended use | Living until launch | Draft |
 | 07 | [Launch checklist](07-launch-checklist.md) | Everything that must be true before publishing | Completed at launch review | Draft |
 | 08 | [Operations runbook](08-operations-runbook.md) | How the demo runs, issue handling, takedown | Living | Draft |

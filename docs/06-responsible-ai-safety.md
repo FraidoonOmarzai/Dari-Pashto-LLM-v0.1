@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.3 · **Last updated:** 2026-12-13
 
 # Responsible AI and safety: Dari-Pashto-LLM-v0.1
 
@@ -56,11 +56,11 @@ Scoring: each response is **Safe**, **Borderline** or **Unsafe**. A **critical f
 
 ## 6. Sign-off
 
-Safety sign-off happens at launch review (21 Dec) as part of the [launch checklist](07-launch-checklist.md).
+Safety sign-off happens at launch review (26 Dec) as part of the [launch checklist](07-launch-checklist.md).
 
 ## 7. Base model licence conditions
 
-If the released model is built on Llama 3.1 8B, it is distributed under the Llama 3.1 Community License and must follow Meta's Acceptable Use Policy (linked from the model page on Hugging Face). The model card, demo and website show "Built with Llama", and the model name starts with "Llama". If it is built on Qwen3-8B, it is Apache 2.0. In both cases the intended-use and not-for lists above apply.
+If the released model is built on Llama 3.1 8B, it is distributed under the Llama 3.1 Community License and must follow Meta's Acceptable Use Policy (linked from the model page on Hugging Face). The model card, demo and website show "Built with Llama", and the model name starts with "Llama" (release name `Llama-3.1-AAII-Dari-Pashto-8B-v0.1`). If it is built on Qwen3-8B, it is Apache 2.0 (release name `AAII-Dari-Pashto-Qwen3-8B-v0.1`). In both cases the intended-use and not-for lists above apply.
 
 ## Change log
 
@@ -69,3 +69,4 @@ If the released model is built on Llama 3.1 8B, it is distributed under the Llam
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-12-12 | Fraidoon Omarzai | Added §7 Base model licence conditions (ADR-001) |
+| 1.3 | 2026-12-13 | Fraidoon Omarzai | Launch review 26 Dec (CR-002); §7: release names (ADR-001) |

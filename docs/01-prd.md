@@ -1,10 +1,10 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor), second raters · **Version:** 1.3 · **Last updated:** 2026-12-12
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor), second raters · **Version:** 1.4 · **Last updated:** 2026-12-13
 
 # Product requirements: Dari-Pashto-LLM-v0.1
 
 ## TL;DR
 
-Afghan Dari and Pashto speakers, and the organisations that serve them, have no free, open AI model that writes natural Afghan Dari and Pashto and can run on their own hardware. v0.1 delivers that model, the first open Afghan-dialect instruction dataset and benchmark, and a public demo, by 22 December 2026.
+Afghan Dari and Pashto speakers, and the organisations that serve them, have no free, open AI model that writes natural Afghan Dari and Pashto and can run on their own hardware. v0.1 delivers that model, the first open Afghan-dialect instruction dataset and benchmark, and a public demo, by 27 December 2026.
 
 ## 1. Problem
 
@@ -72,7 +72,7 @@ Full definitions are in the [evaluation plan](05-evaluation-plan.md).
 | Question | Owner | Due |
 | --- | --- | --- |
 | Which base model? Resolved 12 Dec: fine-tune Qwen3-8B and Llama 3.1 8B, release the better (ADR-001) | Lead | Closed |
-| Which NGO or community group can join user testing? | Lead | 10 Dec 2026 |
+| Which NGO or community group can join user testing? | Lead | 20 Dec 2026 |
 
 ## Change log
 
@@ -82,3 +82,4 @@ Full definitions are in the [evaluation plan](05-evaluation-plan.md).
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-11-20 | Fraidoon Omarzai | Approved by AAII (sponsor) at Gate 0 (DEC-011); status Draft → Approved; document now frozen |
 | 1.3 | 2026-12-12 | Fraidoon Omarzai | Open question on base model closed (ADR-001, CR-001). "Better than its base model" means the base of the released model |
+| 1.4 | 2026-12-13 | Fraidoon Omarzai | Release date 22 → 27 Dec 2026; user-testing question due 20 Dec (CR-002) |

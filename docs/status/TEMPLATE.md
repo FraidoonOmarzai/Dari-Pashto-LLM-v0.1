@@ -11,7 +11,7 @@
 ## Numbers
 | Measure | This week | Target |
 | --- | --- | --- |
-| Afghan Instruct pairs | | 1,000 by 10 Dec (2,000 target) |
+| Afghan Instruct pairs | | 1,000 by 18 Dec (2,000 target) |
 | AfghanEval own items | | 200 by 29 Nov |
 | Best Dari chrF++ / Pashto chrF++ | | +3 over base |
 | Spend to date | £ | ≤ £170 |

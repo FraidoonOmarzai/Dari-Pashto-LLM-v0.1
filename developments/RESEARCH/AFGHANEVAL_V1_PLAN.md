@@ -1,8 +1,8 @@
 # AfghanEval v1.0 plan (research benchmark for Paper 1)
 
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII, annotators, academic collaborator · **Version:** 1.0 · **Last updated:** 2026-11-27
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII, annotators, academic collaborator · **Version:** 1.1 · **Last updated:** 2026-12-13
 >
-> **Do not start before the v0.1 project is closed (Gate 1, 25 Dec 2026).** Work starts Monday 4 January 2027.
+> **Do not start before the v0.1 project is closed (Gate 1, 29 Dec 2026).** Work starts Monday 4 January 2027.
 
 ---
 
@@ -184,3 +184,4 @@ These are optional and cost almost nothing during the v0.1 project:
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-27 | Fraidoon Omarzai | First version |
+| 1.1 | 2026-12-13 | Fraidoon Omarzai | v0.1 Gate 1 moved to 29 Dec (CR-002); start date 4 Jan 2027 unchanged |

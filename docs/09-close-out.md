@@ -1,8 +1,8 @@
-> **Status:** Template · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.0 · **Last updated:** 2026-11-18
+> **Status:** Template · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.1 · **Last updated:** 2026-12-13
 
 # Close-out and retrospective: Dari-Pashto-LLM-v0.1
 
-Written on 23–25 Dec 2026.
+Written on 28–29 Dec 2026.
 
 ## 1. Outcome in one paragraph
 
@@ -12,11 +12,11 @@ Written on 23–25 Dec 2026.
 | --- | --- | --- | --- |
 | AfghanEval | 200+ own items by 29 Nov | | |
 | Base model chosen | 3 Dec | 12 Dec: both fine-tuned, release by ADR-001 rule | Late (9 days) |
-| Afghan Instruct | 1,000+ pairs by 10 Dec | | |
+| Afghan Instruct | 1,000+ pairs by 18 Dec | | |
 | Launch bar | All "Must" lines | | |
-| Serving metrics | 19 Dec | | |
+| Serving metrics | 22 Dec | | |
 | User validation | 10+ testers | | |
-| Public release | 22 Dec | | |
+| Public release | 27 Dec | | |
 
 ## 3. Real-world impact so far
 

@@ -1,20 +1,20 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.5 · **Last updated:** 2026-12-12
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.6 · **Last updated:** 2026-12-13
 
 # Project charter: Dari-Pashto-LLM-v0.1
 
 ## TL;DR
 
-Start 17 Nov 2026, public release by 22 Dec 2026, close 25 Dec 2026. Eight phases, one at a time. Cash budget up to £170. The project lead is also the lead native-speaker writer and rater.
+Start 17 Nov 2026, public release by 27 Dec 2026, close 29 Dec 2026. Eight phases, one at a time. Cash budget up to £170. The project lead is also the lead native-speaker writer and rater.
 
 ## 1. Objectives
 
 1. AfghanEval v0.1 with 200+ project-written items (100 Dari, 100 Pashto), plus FLORES+ and Belebele loaded by script, by **29 Nov**.
-2. Baseline of 2–3 open models and 1 frontier API model; base model chosen (ADR-001) by **3 Dec**.
-3. Afghan Instruct v0.1 with 1,000 minimum (2,000 target) reviewed pairs, including safety examples, by **10 Dec** (data freeze).
-4. Fine-tuned model meeting the launch bar in the evaluation plan by **17 Dec**.
-5. Quantised model served and measured (tokens/sec, p95 latency, cost per 1,000 requests) by **19 Dec**.
-6. User validation with 10+ Afghan testers and launch review passed by **21 Dec**.
-7. Public release by **22 Dec**; close-out by **25 Dec**.
+2. Baseline of 2–3 open models and 1 frontier API model; base model decided (ADR-001) on **12 Dec**: fine-tune Qwen3-8B and Llama 3.1 8B, release the better.
+3. Afghan Instruct v0.1 with 1,000 minimum (2,000 target) reviewed pairs, including safety examples, by **18 Dec** (data freeze).
+4. Fine-tuned model meeting the launch bar in the evaluation plan by **21 Dec**.
+5. Quantised model served and measured (tokens/sec, p95 latency, cost per 1,000 requests) by **22 Dec**.
+6. User validation with 10+ Afghan testers and launch review passed by **26 Dec**.
+7. Public release by **27 Dec**; close-out by **29 Dec**.
 
 ## 2. Scope
 
@@ -34,13 +34,13 @@ Out-of-scope ideas go to [`later.md`](later.md).
 | Phase | Dates (2026) | Lab-style output | Exit criteria |
 | --- | --- | --- | --- |
 | 0 Initiation | Tue 17 – Fri 20 Nov | PRD, charter, design doc, data plan, eval plan drafts | Gate 0: PRD and charter approved |
-| 1 Benchmark | Sat 21 – Sun 29 Nov | AfghanEval dev/test; eval harness | Harness scores any model end to end |
-| 2 Baseline | Mon 30 Nov – Thu 3 Dec | Baseline report; ADR-001 | Base model chosen with numbers |
-| 3 Data | Fri 4 – Thu 10 Dec | Afghan Instruct; training mix; datasheets | Checkpoint: 1,000+ pairs; data frozen |
-| 4 Training | Fri 11 – Thu 17 Dec | Training runs in MLflow; model candidate | Eval plan launch bar met (or gap documented) |
-| 5 Serving | Fri 18 – Sat 19 Dec | AWQ + GGUF; vLLM + FastAPI + Docker; perf report | Performance report done |
-| 6 Validation and launch | Sun 20 – Tue 22 Dec | Red-team report; user test; launch review; release | Launch checklist complete; release live |
-| 7 Close-out | Wed 23 – Fri 25 Dec | Article; retrospective | Gate 1: close-out approved |
+| 1 Benchmark | Sat 21 Nov – Fri 4 Dec (actual) | AfghanEval dev/test; eval harness | Harness scores any model end to end |
+| 2 Baseline | Sat 5 – Sun 13 Dec (actual) | Baseline report; ADR-001 | Base model chosen with numbers |
+| 3 Data | Mon 14 – Fri 18 Dec | Afghan Instruct; training mix; datasheets | Checkpoint: 1,000+ pairs; data frozen |
+| 4 Training | Sat 19 – Mon 21 Dec | Training runs in MLflow; model candidate | Eval plan launch bar met (or gap documented) |
+| 5 Serving | Tue 22 Dec | AWQ + GGUF; vLLM + FastAPI + Docker; perf report | Performance report done |
+| 6 Validation and launch | Wed 23 – Sun 27 Dec | Red-team report; user test; launch review; release | Launch checklist complete; release live |
+| 7 Close-out | Mon 28 – Tue 29 Dec | Article; retrospective | Gate 1: close-out approved |
 
 Writing Afghan Instruct pairs runs about 1 hour a day from 21 Nov, alongside Phases 1–2.
 
@@ -68,10 +68,10 @@ R = does, A = approves, C = consulted, I = informed.
 
 | Audience | What | When |
 | --- | --- | --- |
-| Sponsor | Weekly status report (`status/`) | Fridays 27 Nov, 4, 11, 18 Dec |
-| Sponsor | Gate reviews | 20 Nov (Gate 0), 10 Dec (checkpoint), 21 Dec (launch review), 25 Dec (Gate 1) |
+| Sponsor | Weekly status report (`status/`) | 27 Nov, 4 Dec, 13 Dec (Phase 2), 18 Dec, 24 Dec, 29 Dec (final) |
+| Sponsor | Gate reviews | 20 Nov (Gate 0), 18 Dec (checkpoint), 26 Dec (launch review), 29 Dec (Gate 1) |
 | Raters, testers | Guides, tasks, thanks | Phases 1, 4, 6 |
-| Public | Release notes, article | 22–25 Dec |
+| Public | Release notes, article | 27–29 Dec |
 
 ## 6. Budget
 
@@ -96,9 +96,9 @@ Cap £170. Spending controls: hard limit on the GPU account; test on tiny models
 | Gate | Date | Question | Decisions |
 | --- | --- | --- | --- |
 | Gate 0 | 20 Nov | PRD and charter approved; tooling and time ready? | Start / start with changes / wait |
-| Checkpoint | 10 Dec | 1,000+ pairs and base model chosen? | Continue / apply cut order |
-| Launch review | 21 Dec | Launch checklist complete? | Release / fix and release by 22 Dec / hold |
-| Gate 1 | 25 Dec | Close-out complete and approved? | Close |
+| Checkpoint | 18 Dec | 1,000+ pairs and base model chosen? | Continue / apply cut order |
+| Launch review | 26 Dec | Launch checklist complete? | Release / fix and release by 27 Dec / hold |
+| Gate 1 | 29 Dec | Close-out complete and approved? | Close |
 
 **Cut order if time runs short:** demo extras → serving extras → summarisation task → Afghan Instruct above 1,000 pairs. Evaluation, safety and the launch checklist are never cut.
 
@@ -121,3 +121,4 @@ Cap £170. Spending controls: hard limit on the GPU account; test on tiny models
 | 1.3 | 2026-11-20 | Fraidoon Omarzai | Filled in second-rater names in §4 and sponsor in §8 (planned blanks, no scope change; DEC-012) |
 | 1.4 | 2026-12-12 | Fraidoon Omarzai | Scope: two base model candidates, one released (CR-001, ADR-001, DEC-017) |
 | 1.5 | 2026-12-12 | Fraidoon Omarzai | §4: sponsor named as Fraidoon Omarzai, co-founder of AAII (DEC-018) |
+| 1.6 | 2026-12-13 | Fraidoon Omarzai | New schedule: release 27 Dec, close 29 Dec; summary, objectives 3–7, phases, communication and gates updated (CR-002, DEC-020). Objective 2: base model decision (CR-001) |

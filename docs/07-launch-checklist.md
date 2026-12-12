@@ -1,8 +1,8 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.1 · **Last updated:** 2026-11-18
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.2 · **Last updated:** 2026-12-13
 
 # Launch checklist: Dari-Pashto-LLM-v0.1
 
-Launch review: **Mon 21 Dec 2026**. Release: **Tue 22 Dec 2026**. Every box is ticked, or the item has a written exception approved by the sponsor.
+Launch review: **Sat 26 Dec 2026**. Release: **Sun 27 Dec 2026**. Every box is ticked, or the item has a written exception approved by the sponsor.
 
 ## Quality
 - [ ] Launch bar results recorded (eval plan §6) on the hidden test split
@@ -51,3 +51,4 @@ Launch review: **Mon 21 Dec 2026**. Release: **Tue 22 Dec 2026**. Every box is t
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
+| 1.2 | 2026-12-13 | Fraidoon Omarzai | Launch review 26 Dec, release 27 Dec (CR-002) |

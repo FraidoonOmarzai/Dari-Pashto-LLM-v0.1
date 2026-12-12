@@ -146,6 +146,10 @@ def main(argv=None) -> int:
     ap.add_argument("--base-url", help="OpenAI-compatible base URL, e.g. http://localhost:8001/v1")
     ap.add_argument("--api-key-env", default="EVAL_API_KEY", help="env var holding the API key")
     ap.add_argument("--disable-thinking", action="store_true", help="send enable_thinking=false (vLLM, Qwen3)")
+    ap.add_argument("--no-sampling-params", action="store_true",
+                    help="openai backend: do not send temperature/top_p (required by Claude 4.7+ and Claude 5)")
+    ap.add_argument("--max-tokens", type=int, default=MAX_NEW_TOKENS,
+                    help="openai backend: max output tokens (raise for APIs that think by default)")
     ap.add_argument("--split", choices=("dev", "test"), default="dev")
     ap.add_argument("--suites", default=",".join(ALL_SUITES))
     ap.add_argument("--flores-limit", type=int, default=200, help="sentence pairs per language (0 = all)")
@@ -175,7 +179,8 @@ def main(argv=None) -> int:
 
     if todo:
         backend = make_backend(args.backend, args.model, args.base_url, args.api_key_env,
-                               args.disable_thinking)
+                               args.disable_thinking, send_sampling=not args.no_sampling_params,
+                               max_tokens=args.max_tokens)
         with out_file.open("a", encoding="utf-8") as f:
             for n, job in enumerate(todo, 1):
                 output = backend.generate(prompts.messages(job["prompt"]))
@@ -191,7 +196,9 @@ def main(argv=None) -> int:
     scores = score(records)
     meta = {
         "model": args.model, "backend": args.backend, "split": args.split, "suites": suites,
-        "temperature": TEMPERATURE, "top_p": TOP_P, "max_new_tokens": MAX_NEW_TOKENS,
+        "temperature": None if args.no_sampling_params else TEMPERATURE,
+        "top_p": None if args.no_sampling_params else TOP_P,
+        "max_new_tokens": args.max_tokens if args.backend == "openai" else MAX_NEW_TOKENS,
         "system_prompt": prompts.SYSTEM_PROMPT, "git_commit": git_commit(),
         "created": datetime.now(UTC).isoformat(timespec="seconds"),
     }

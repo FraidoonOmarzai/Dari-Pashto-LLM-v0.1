@@ -1,10 +1,10 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.2 · **Last updated:** 2026-11-27
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Second raters, AAII · **Version:** 1.3 · **Last updated:** 2026-12-13
 
 # Data plan: AfghanEval and Afghan Instruct v0.1
 
 ## TL;DR
 
-Two datasets written or corrected by native speakers, plus licence-checked public data. AfghanEval measures Afghan Dari and Pashto quality; Afghan Instruct teaches it. Data freezes on 10 Dec 2026. Both are released under CC BY 4.0 with datasheets.
+Two datasets written or corrected by native speakers, plus licence-checked public data. AfghanEval measures Afghan Dari and Pashto quality; Afghan Instruct teaches it. Data freezes on 18 Dec 2026. Both are released under CC BY 4.0 with datasheets.
 
 ## 1. Datasets
 
@@ -103,7 +103,7 @@ Optional AfghanEval fields (optional in v0.1; copied into the JSONL only when fi
 
 ## 9. Data freeze
 
-On **10 Dec 2026**, datasets are tagged `data-v0.1` in Git and DVC. After the freeze, changes need a decision log entry.
+On **18 Dec 2026**, datasets are tagged `data-v0.1` in Git and DVC. After the freeze, changes need a decision log entry.
 
 ## 10. Datasheets
 
@@ -116,3 +116,4 @@ Each dataset ships with a card (`datasets/*/README.md`) covering: motivation, co
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-11-27 | Fraidoon Omarzai | §4: AfghanEval master sheet and `make sheet` conversion; §8: optional `dimension` and `difficulty` fields |
+| 1.3 | 2026-12-13 | Fraidoon Omarzai | Data freeze moved to 18 Dec (CR-002) |

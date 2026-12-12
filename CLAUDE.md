@@ -3,7 +3,7 @@
 Open Afghan Dari and Pashto language model, instruction dataset (Afghan Instruct) and benchmark (AfghanEval), published by AAII. Real users: Afghan speakers, NGOs, teachers, developers who need a free, self-hostable model that writes natural Afghan Dari and Pashto.
 
 ## Current phase
-**Phase 2 — Baseline and model choice (30 Nov – 3 Dec 2026; baseline run 12 Dec, human ratings pending).** Update this line at the start of every phase.
+**Phase 3: Data (Mon 14 – Fri 18 Dec 2026).** Update this line at the start of every phase.
 Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not start work from a later phase.
 
 ## Where things are
@@ -37,7 +37,7 @@ Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not 
 - Every document keeps its header line (Status, Owner, Reviewers, Version, Last updated) and a Change log table at the bottom. Update both on every change.
 - Status values: Draft → In review → Approved → Superseded / Final.
 - Frozen after approval: 01-prd, 02-project-charter, 03-technical-design, 05-evaluation-plan. Do not rewrite them; add an ADR (`adr/`) or change request (`changes/`) and a change-log line.
-- Living: 04-data-plan (until 10 Dec), 06-responsible-ai-safety, 08-operations-runbook, registers/.
+- Living: 04-data-plan (until 18 Dec), 06-responsible-ai-safety, 08-operations-runbook, registers/.
 - Append-only: adr/, status/, changes/, registers/decisions.csv (newest first). Never edit old entries except their status.
 - Status reports: copy `status/TEMPLATE.md` to `status/YYYY-MM-DD-status.md` every Friday.
 - Plain, short sentences. Numbers with units. No invented facts: leave a clearly marked blank if unknown.
@@ -50,7 +50,7 @@ Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not 
 - Language content is written or corrected by native speakers. Do not write Dari or Pashto content yourself unless asked, and mark anything you draft for review.
 - Follow `docs/guides/writing-guide.md`: Afghan forms, not Iranian Persian or Pakistani Pashto; no personal data; no copied text.
 - Dataset cards (`*/README.md`) must stay accurate: update counts and limitations when data changes.
-- After data freeze (tag `data-v0.1`, 10 Dec), changes need a decision log entry.
+- After data freeze (tag `data-v0.1`, 18 Dec), changes need a decision log entry.
 
 ### eval/ — Phases 1, 2, 4, 6
 - `run.py` scores a model on AfghanEval dev (default), FLORES+ devtest, Belebele Pashto and the English check, using `docs/05-evaluation-plan.md`.
@@ -99,4 +99,4 @@ Follow `developments/PHASES/PHASES_GUIDE.md` for the current phase only. Do not 
 - `app.py`: Gradio chat for a Hugging Face Space (ZeroGPU), install with `uv sync --group demo`.
 - Must show a disclaimer in Dari, Pashto and English, and a link to report problems (GitHub issue template).
 - Use the system prompt from `docs/06-responsible-ai-safety.md`. Stateless; no tools; no storing of user messages.
-- Must work on a phone browser. Keep the Space private until launch review (21 Dec).
+- Must work on a phone browser. Keep the Space private until launch review (26 Dec).

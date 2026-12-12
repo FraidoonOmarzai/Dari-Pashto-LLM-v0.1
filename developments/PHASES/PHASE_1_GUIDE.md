@@ -1,6 +1,6 @@
 # Phase 1 guide: building AfghanEval and the evaluation harness
 
-> **Status:** Active · **Owner:** Fraidoon Omarzai · **Dates:** Sat 21 – Sun 29 Nov 2026 · **Version:** 1.1 · **Last updated:** 2026-11-27
+> **Status:** Active · **Owner:** Fraidoon Omarzai · **Dates:** Sat 21 – Sun 29 Nov 2026 · **Version:** 1.2 · **Last updated:** 2026-12-13
 >
 > Phase 0 is complete. This guide tells you exactly what to do in Phase 1, day by day, how to do it, which files you will create, and how you know the phase is finished. Overview of all phases: [`PHASES_GUIDE.md`](PHASES_GUIDE.md).
 
@@ -227,10 +227,10 @@ It downloads the GlotLID model once and shows the top labels for your Dari and P
 
 | Suite | Items | Scores |
 | --- | --- | --- |
-| `afghaneval` | Your dev items (or the hidden test with `--split test`) | chrF++ per language and task (an automatic proxy; human ratings decide quality), dialect-marker rate for Dari outputs |
-| `flores` | 200 sentence pairs per language, both directions | chrF++, dialect-marker rate for English→Dari |
-| `belebele` | 900 Pashto reading-comprehension questions | Accuracy |
-| `english` | 100 English questions | Accuracy (English regression check) |
+| afghaneval | Your dev items (or the hidden test with `--split test`) | chrF++ per language and task (an automatic proxy; human ratings decide quality); dialect-marker rate for Dari and Pashto outputs (not for translations into English) |
+| flores | 200 sentence pairs per language by default (`--flores-limit`), both directions | chrF++; dialect-marker rate for English→Dari and English→Pashto |
+| belebele | 900 Pashto reading-comprehension questions by default (`--belebele-limit`) | Accuracy |
+| english | 100 English questions | Accuracy (English regression check) |
 
 It saves everything in `eval/outputs/<run-name>/`:
 - `outputs.jsonl`: every prompt, reference and model output (one line per item)
@@ -360,7 +360,7 @@ Open a pull request from `feat/phase-1-afghaneval`, go through its checklist (**
 - [ ] Outputs, ratings and the master sheet backed up privately
 - [ ] Status report sent; risks updated; PR merged
 
-When every box is ticked, Phase 2 (Baseline and model choice, Mon 30 Nov – Thu 3 Dec) starts.
+When every box is ticked, Phase 2 (Baseline and model choice) starts. Phase 1 finished on Fri 4 Dec; Phase 2 ran Sat 5 – Sun 13 Dec (CR-002).
 
 ## 14. Troubleshooting
 
@@ -381,3 +381,4 @@ When every box is ticked, Phase 2 (Baseline and model choice, Mon 30 Nov – Thu
 | --- | --- | --- | --- |
 | 1.0 | 2026-11-20 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-27 | Fraidoon Omarzai | Optional `dimension` and `difficulty` columns (§4.1, §11, §12); tests now 12 |
+| 1.2 | 2026-12-13 | Fraidoon Omarzai | §9.1: dialect-marker rate measured for Pashto too; §13: actual Phase 2 dates (CR-002) |

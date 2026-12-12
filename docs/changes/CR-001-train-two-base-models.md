@@ -13,7 +13,7 @@ The Phase 2 baseline showed Llama 3.1 8B writes Dari (+29 chrF++) and Pashto (+1
 | --- | --- |
 | Scope | Two QLoRA training runs instead of one; one release model |
 | Cost | About £5–10 extra GPU time; within the £170 budget |
-| Dates | No change to 22 Dec; if time runs short, train Llama first |
+| Dates | Fits Phase 4 (19–21 Dec, CR-002); if time runs short, train Llama first |
 | Risks | Released model may carry the Llama licence (name must start with "Llama", "Built with Llama", Meta Acceptable Use Policy). See R16, R17 |
 
 ## Decision

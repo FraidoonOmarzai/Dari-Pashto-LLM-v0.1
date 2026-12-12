@@ -1,4 +1,4 @@
-> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Technical reviewer (optional), AAII · **Version:** 1.2 · **Last updated:** 2026-12-12
+> **Status:** Draft · **Owner:** Fraidoon Omarzai · **Reviewers:** Technical reviewer (optional), AAII · **Version:** 1.3 · **Last updated:** 2026-12-13
 
 # Technical design: Dari-Pashto-LLM-v0.1
 
@@ -93,8 +93,8 @@ Before training, measure tokens per word for Dari and Pashto with each candidate
 
 | Question | Resolved by |
 | --- | --- |
-| Final base model | Both fine-tuned; release model chosen on dev results by the ADR-001 rule (17 Dec) |
-| Final data mix | Run results (17 Dec) |
+| Final base model | Both fine-tuned; release model chosen on dev results by the ADR-001 rule (21 Dec) |
+| Final data mix | Run results (21 Dec) |
 
 ## Change log
 
@@ -103,3 +103,4 @@ Before training, measure tokens per word for Dari and Pashto with each candidate
 | 1.0 | 2026-11-17 | Fraidoon Omarzai | First version |
 | 1.1 | 2026-11-18 | Fraidoon Omarzai | Project renamed to Dari-Pashto-LLM-v0.1 (GitHub repo name) |
 | 1.2 | 2026-12-12 | Fraidoon Omarzai | Base model section updated after the Phase 2 baseline (ADR-001, CR-001) |
+| 1.3 | 2026-12-13 | Fraidoon Omarzai | Open-question dates moved to 21 Dec (CR-002) |
