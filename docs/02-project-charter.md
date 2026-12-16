@@ -1,4 +1,4 @@
-> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.6 · **Last updated:** 2026-12-13
+> **Status:** Approved · **Owner:** Fraidoon Omarzai · **Reviewers:** AAII (sponsor) · **Version:** 1.7 · **Last updated:** 2026-12-16
 
 # Project charter: Dari-Pashto-LLM-v0.1
 
@@ -81,13 +81,13 @@ Prices checked Nov 2026 at $1 ≈ £0.76; RunPod about $0.34/h (Community Cloud)
 | --- | --- | --- | --- | --- |
 | GPU: training | 50–70 GPU h | 13 | 47 | |
 | GPU: drafting with Apache 2.0 model | 8–15 GPU h | 2 | 10 | |
-| GPU: baselines and red-team runs | 8–20 GPU h | 2 | 14 | Phase 2 baseline: [TBD — RunPod billing] |
+| GPU: baselines and red-team runs | 8–20 GPU h | 2 | 14 | ~3 (Phase 2 baseline, $4 RunPod) |
 | GPU: serving benchmarks | 5–15 GPU h | 1 | 10 | |
 | Frontier API (baseline only) | Never used to create training data | 10 | 30 | |
 | Storage | 2 months | 5 | 15 | |
 | Hugging Face PRO (demo GPU quota) | $9/month × 2 | 0 | 14 | |
 | Contingency 20% | | 7 | 28 | |
-| **Total** | | **40** | **168** | |
+| **Total** | | **40** | **168** | **~3 to date (16 Dec)** |
 
 Cap £170. Spending controls: hard limit on the GPU account; test on tiny models first; stop pods and delete volumes after runs.
 
@@ -122,3 +122,4 @@ Cap £170. Spending controls: hard limit on the GPU account; test on tiny models
 | 1.4 | 2026-12-12 | Fraidoon Omarzai | Scope: two base model candidates, one released (CR-001, ADR-001, DEC-017) |
 | 1.5 | 2026-12-12 | Fraidoon Omarzai | §4: sponsor named as Fraidoon Omarzai, co-founder of AAII (DEC-018) |
 | 1.6 | 2026-12-13 | Fraidoon Omarzai | New schedule: release 27 Dec, close 29 Dec; summary, objectives 3–7, phases, communication and gates updated (CR-002, DEC-020). Objective 2: base model decision (CR-001) |
+| 1.7 | 2026-12-16 | Fraidoon Omarzai | §6: actual spend to date, about £3 for the Phase 2 baseline GPU (planned blank, no budget change) |

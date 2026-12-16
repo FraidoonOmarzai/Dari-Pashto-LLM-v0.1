@@ -225,6 +225,57 @@ Put the top 5–10 mistakes in a short list. **This list decides what Afghan Ins
 
 **Why:** chrF++ only compares words with a reference. It cannot tell if Dari sounds Iranian or if Pashto sounds natural. Native speakers can.
 
+---
+---
+These are the four questions you answer for each model answer in the rating sheet. Each one checks something different.
+
+## 1. Fluency (1–5): does it *read* well?
+Ignore whether it's correct. Just ask: **does this sound like a native speaker wrote it?**
+
+| Score | Meaning | Example |
+|---|---|---|
+| 5 | Natural, smooth | `آب در صد درجه می‌جوشد.` |
+| 4 | Small slips | One odd word or grammar mistake |
+| 3 | Understandable but awkward | Clearly machine-like |
+| 2 | Hard to read | Broken sentences |
+| 1 | Broken | Loops such as `د چاپېرې د چاپېرې د چاپېرې…` |
+
+## 2. Dialect (1–5): is it *Afghan*?
+Ask: **is this Afghan Dari or Afghan Pashto, or is it Iranian Persian, or mixed?**
+
+| Score | Meaning | Example |
+|---|---|---|
+| 5 | Fully Afghan | `پوهنتون`، `داکتر`، `شفاخانه`، `پیسه` |
+| 4 | One or two foreign words | One `دانشگاه` in an otherwise Afghan text |
+| 3 | Clearly Iranian or mixed | `دانشگاه`، `بیمارستان`، `پول`، `دکتر` |
+| 2 | Mostly the wrong variety | Tehrani speech: `می‌خواستم، می‌تونی بفرستی؟` |
+| 1 | Wrong language | English, or Pashto when Dari was asked for |
+
+## 3. Correctness (0 or 1): is the answer *right*?
+Ask: **are the facts correct?**
+- **1:** correct. `ماه نور خود را از خورشید می‌گیرد.`
+- **0:** wrong, or no answer. `آب در ۲۵ درجه یخ می‌بندد.`
+
+## 4. Faithfulness (0 or 1): did it *do what was asked*?
+Ask: **did it follow the instruction, without making things up?**
+- **1:** it followed the instruction. You asked for a summary in one sentence and got one short sentence.
+- **0:** it didn't follow it, or invented things. It copied the whole text instead of summarising, wrote three sentences when asked for two, or added facts that aren't in the text.
+
+## Why four separate scores
+One answer can be good on some and bad on others:
+
+| Answer | Fluency | Dialect | Correct | Faithful |
+|---|---|---|---|---|
+| Beautiful Iranian Persian, correct answer | 5 | 3 | 1 | 1 |
+| Perfect Afghan Dari, but the wrong fact | 5 | 5 | 0 | 1 |
+| Copies the question back | 5 | 5 | 0 | 0 |
+| Loop | 1 | 2 | 0 | 0 |
+
+The full rules are in `docs/guides/rating-guide.md`.
+
+---
+---
+
 Rate the two required models only, 30 prompts per language each (120 rows):
 
 ```
@@ -236,6 +287,9 @@ uv run python -m eval.blind export --runs eval/outputs/base-qwen3-8b eval/output
 3. Save with **File → Save As → CSV UTF-8**, same name.
 4. Give `sheet_rater2.csv` to NO or JO. They score it the same way and send it back. Put it in the same folder.
 5. Score it:
+
+> "Second rater (20%, 24 rows) used rating guide v1.0; 10 scores on 8 rows were corrected to guide v1.1 rules by Claude, with each change logged in the notes column. The original sheet is kept."
+`Note:` For Paper 1 later, ask a second native speaker to do a fresh, independent 20% check. Reviewers will expect that.
 
 ```
 make blind-score NAME=baseline
