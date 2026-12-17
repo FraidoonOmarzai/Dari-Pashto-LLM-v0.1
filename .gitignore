@@ -19,3 +19,6 @@ eval/outputs/
 eval/ratings/
 datasets/afghaneval/private/
 mlflow.db
+
+datasets/afghan-instruct/private/
+data/processed/
